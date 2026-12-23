@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>अध्याय 11: विद्युत - नोट्स | Education Path</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body.notes-page { font-family: "Nirmala UI", "Mangal", Arial, sans-serif; background: linear-gradient(135deg, #eef4ff 0%, #f8f0ff 50%, #eefcf7 100%); color: #1e293b; margin: 0; padding: 0; line-height: 1.75; }
+    .notes-page header { background: linear-gradient(135deg, #0b4f8a, #1976d2); color: #ffffff; padding: 20px; text-align: center; }
+    .notes-page header h1 { margin: 0 0 6px 0; font-size: 30px; }
+    .notes-page header p { margin: 0 0 12px 0; color: #e3f2fd; }
+    .notes-page nav a { color: #ffffff; text-decoration: none; padding: 6px 14px; border-radius: 6px; background: rgba(255, 255, 255, 0.16); font-weight: 600; margin: 0 4px; display: inline-block; }
+    .notes-container { max-width: 980px; margin: 24px auto; padding: 30px; background: #ffffff; border-radius: 16px; box-shadow: 0 10px 30px rgba(26, 115, 232, 0.14); border-top: 6px solid #0284c7; }
+    .chapter-banner { background: linear-gradient(135deg, #0284c7, #0f766e); color: #ffffff; padding: 22px 25px; border-radius: 12px; margin-bottom: 20px; }
+    .chapter-banner h2 { margin: 0 0 10px 0; font-size: 26px; color: #ffffff; }
+    .section-heading { background: linear-gradient(to right, #0284c7, #2563eb); color: #ffffff; padding: 11px 16px; border-radius: 8px; margin-top: 26px; font-size: 21px; }
+    .equation-box { background: #ecfdf5; border: 1px solid #a7f3d0; border-left: 5px solid #10b981; color: #065f46; padding: 12px 16px; border-radius: 8px; margin: 12px 0; font-family: Consolas, monospace; font-size: 15px; font-weight: 700; }
+    .mcq-item { background: #f8faff; border: 1px solid #dbeafe; border-left: 5px solid #3b82f6; padding: 14px 18px; border-radius: 10px; margin: 12px 0; }
+    .mcq-item label { display: block; padding: 7px 12px; margin: 6px 0; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 6px; cursor: pointer; }
+    .qa-box { background: #fdf4ff; border: 1px solid #f5d0fe; border-left: 5px solid #c026d3; padding: 14px 18px; border-radius: 10px; margin: 12px 0; }
+    details summary { cursor: pointer; font-weight: 700; color: #6d28d9; margin-top: 6px; }
+    .quiz-btn { background: linear-gradient(to right, #16a34a, #059669); color: #ffffff; border: none; padding: 12px 22px; border-radius: 8px; cursor: pointer; font-size: 15px; font-weight: 700; margin-right: 10px; margin-top: 10px; }
+    .reset-btn { background: linear-gradient(to right, #ef4444, #dc2626); }
+    .quiz-summary { background: linear-gradient(to right, #dbeafe, #e0e7ff); border: 2px solid #6366f1; color: #1e1b4b; padding: 15px 20px; border-radius: 10px; font-weight: 700; font-size: 17px; margin-top: 14px; }
+    .back-btn { display: inline-block; background: #1a73e8; color: #ffffff; padding: 10px 18px; border-radius: 8px; text-decoration: none; font-weight: 700; }
+    .notes-page footer { background: #0b4f8a; color: #ffffff; text-align: center; padding: 16px 20px; margin-top: 32px; }
+  </style>
+</head>
+<body class="notes-page">
+  <header><h1>Education Path</h1><p>यूपी बोर्ड कक्षा 9 से 12 निःशुल्क अध्ययन सामग्री</p><nav><a href="index.html">Home</a><a href="class10.html">Class 10</a><a href="science10.html">Class 10 Science</a></nav></header>
+  <main class="notes-container">
+    <div class="chapter-banner"><h2>अध्याय 11: विद्युत (Electricity)</h2></div>
+    <section>
+      <h3 class="section-heading">1. मुख्य सूत्र</h3>
+      <div class="equation-box">
+        ओम का नियम: V = IR &nbsp;|&nbsp; श्रेणी क्रम: R = R₁ + R₂ + R₃ &nbsp;|&nbsp; समांतर क्रम: 1/R = 1/R₁ + 1/R₂<br>
+        जूल का तापन नियम: H = I²Rt &nbsp;|&nbsp; शक्ति: P = VI = I²R = V²/R &nbsp;|&nbsp; 1 kWh = 3.6 × 10⁶ J
+      </div>
+    </section>
+    <section>
+      <h3 class="section-heading">2. MCQ अभ्यास</h3>
+      <div id="mcq-list"></div>
+      <button class="quiz-btn" onclick="checkQuiz()">स्कोर जाँचें</button>
+      <button class="quiz-btn reset-btn" onclick="resetQuiz()">रीसेट</button>
+      <div id="score-box" class="quiz-summary">स्कोर: 0 / 4</div>
+    </section>
+    <section>
+      <h3 class="section-heading">3. महत्वपूर्ण प्रश्न</h3>
+      <div class="qa-box"><p><strong>प्र.1. घरेलू परिपथों में उपकरण समांतर क्रम में क्यों जोड़े जाते हैं?</strong></p><details><summary>उत्तर देखें</summary><p>प्रत्येक उपकरण को समान विभवांतर (220V) मिले और एक खराब होने पर बाकी चलते रहें।</p></details></div>
+    </section>
+    <div style="margin-top:24px;"><a class="back-btn" href="science10.html">← कक्षा 10 विज्ञान के अध्यायों पर वापस जाएँ</a></div>
+  </main>
+  <footer><p>&copy; 2026 Education Path. सर्वाधिकार सुरक्षित।</p></footer>
+  <script>
+    const qs=[["विद्युत धारा का SI मात्रक है —",["वोल्ट","ऐम्पियर (A)","ओम","वाट"],"b"],["प्रतिरोध का SI मात्रक है —",["ओम (Ω)","कूलॉम","जूल","वाट"],"a"],["1 यूनिट (kWh) कितने जूल के बराबर है?",["3.6×10⁵ J","3.6×10⁶ J","1000 J","3600 J"],"b"],["अमीटर को परिपथ में कैसे जोड़ा जाता है?",["समांतर क्रम","श्रेणी क्रम","किसी भी क्रम","बाहर"],"b"]];
+    const box=document.getElementById("mcq-list");
+    qs.forEach((q,i)=>{ box.innerHTML+=`<div class="mcq-item"><p><strong>${i+1}. ${q[0]}</strong></p>${["a","b","c","d"].map((k,j)=>`<label><input type="radio" name="q${i}" value="${k}"> (${k.toUpperCase()}) ${q[1][j]}</label>`).join("")}</div>`; });
+    function checkQuiz(){ let s=0; qs.forEach((q,i)=>{ const c=document.querySelector(`input[name="q${i}"]:checked`); if(c && c.value===q[2]) s++; }); document.getElementById("score-box").textContent=`स्कोर: ${s} / ${qs.length}`; }
+    function resetQuiz(){ qs.forEach((_,i)=>document.querySelectorAll(`input[name="q${i}"]`).forEach(e=>e.checked=false)); document.getElementById("score-box").textContent="स्कोर: 0 / 4"; }
+  </script>
+</body>
+</html>

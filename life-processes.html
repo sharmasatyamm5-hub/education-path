@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>अध्याय 5: जैव प्रक्रम - संपूर्ण नोट्स व प्रश्न बैंक | Education Path</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body.notes-page {
+      font-family: "Nirmala UI", "Mangal", Arial, sans-serif;
+      background: linear-gradient(135deg, #eef4ff 0%, #f8f0ff 50%, #eefcf7 100%);
+      color: #1e293b;
+      margin: 0;
+      padding: 0;
+      line-height: 1.75;
+    }
+    .notes-page header {
+      background: linear-gradient(135deg, #0b4f8a, #1976d2);
+      color: #ffffff;
+      padding: 20px;
+      text-align: center;
+    }
+    .notes-page header h1 { margin: 0 0 6px 0; font-size: 30px; }
+    .notes-page header p { margin: 0 0 12px 0; color: #e3f2fd; }
+    .notes-page nav a {
+      color: #ffffff;
+      text-decoration: none;
+      padding: 6px 14px;
+      border-radius: 6px;
+      background: rgba(255, 255, 255, 0.16);
+      font-weight: 600;
+      margin: 0 4px;
+      display: inline-block;
+    }
+    .notes-container {
+      max-width: 980px;
+      margin: 24px auto;
+      padding: 30px;
+      background: #ffffff;
+      border-radius: 16px;
+      box-shadow: 0 10px 30px rgba(26, 115, 232, 0.14);
+      border-top: 6px solid #15803d;
+    }
+    .chapter-banner {
+      background: linear-gradient(135deg, #166534, #0f766e);
+      color: #ffffff;
+      padding: 22px 25px;
+      border-radius: 12px;
+      margin-bottom: 20px;
+    }
+    .chapter-banner h2 { margin: 0 0 10px 0; font-size: 26px; color: #ffffff; }
+    .badge-row span {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.22);
+      padding: 4px 12px;
+      border-radius: 20px;
+      font-size: 13px;
+      margin-right: 8px;
+      margin-top: 4px;
+    }
+    .toc-box {
+      background: linear-gradient(to right, #f0fdf4, #f0fdfa);
+      border: 1px solid #bbf7d0;
+      border-left: 5px solid #16a34a;
+      padding: 16px 22px;
+      border-radius: 10px;
+      margin: 16px 0;
+    }
+    .toc-box a { color: #14532d; text-decoration: none; font-weight: 600; }
+    .section-heading {
+      background: linear-gradient(to right, #15803d, #0f766e);
+      color: #ffffff;
+      padding: 11px 16px;
+      border-radius: 8px;
+      margin-top: 26px;
+      font-size: 21px;
+    }
+    .sub-heading {
+      color: #166534;
+      border-bottom: 2px dashed #86efac;
+      padding-bottom: 4px;
+      margin-top: 22px;
+      font-size: 18px;
+    }
+    .equation-box {
+      background: #ecfdf5;
+      border: 1px solid #a7f3d0;
+      border-left: 5px solid #10b981;
+      color: #065f46;
+      padding: 12px 16px;
+      border-radius: 8px;
+      margin: 12px 0;
+      font-family: Consolas, monospace;
+      font-size: 15px;
+      font-weight: 700;
+    }
+    .tip-box {
+      background: #fffbeb;
+      border: 1px solid #fde68a;
+      border-left: 5px solid #f59e0b;
+      color: #92400e;
+      padding: 14px 18px;
+      border-radius: 8px;
+      margin: 14px 0;
+    }
+    .exam-prep-box {
+      background: #f0fdf4;
+      border: 1px solid #bbf7d0;
+      border-left: 5px solid #16a34a;
+      padding: 16px 20px;
+      border-radius: 10px;
+      margin: 14px 0;
+    }
+    table.notes-table { width: 100%; border-collapse: collapse; margin: 14px 0; }
+    table.notes-table th {
+      background: linear-gradient(to right, #15803d, #0284c7);
+      color: #ffffff;
+      padding: 12px;
+      text-align: left;
+    }
+    table.notes-table td { border: 1px solid #e2e8f0; padding: 11px; }
+    table.notes-table tr:nth-child(even) { background: #f8fafc; }
+    .mcq-item {
+      background: #f8faff;
+      border: 1px solid #dbeafe;
+      border-left: 5px solid #3b82f6;
+      padding: 14px 18px;
+      border-radius: 10px;
+      margin: 12px 0;
+    }
+    .mcq-item label {
+      display: block;
+      padding: 7px 12px;
+      margin: 6px 0;
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    .mcq-feedback { margin-top: 8px; font-weight: 700; font-size: 14px; }
+    .qa-box {
+      background: #fdf4ff;
+      border: 1px solid #f5d0fe;
+      border-left: 5px solid #c026d3;
+      padding: 14px 18px;
+      border-radius: 10px;
+      margin: 12px 0;
+    }
+    .long-box {
+      background: #fff7ed;
+      border: 1px solid #fed7aa;
+      border-left: 5px solid #ea580c;
+      padding: 14px 18px;
+      border-radius: 10px;
+      margin: 12px 0;
+    }
+    details summary { cursor: pointer; font-weight: 700; color: #6d28d9; margin-top: 6px; }
+    .quiz-btn {
+      background: linear-gradient(to right, #16a34a, #059669);
+      color: #ffffff;
+      border: none;
+      padding: 12px 22px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 15px;
+      font-weight: 700;
+      margin-right: 10px;
+      margin-top: 10px;
+    }
+    .reset-btn { background: linear-gradient(to right, #ef4444, #dc2626); }
+    .quiz-summary {
+      background: linear-gradient(to right, #dbeafe, #e0e7ff);
+      border: 2px solid #6366f1;
+      color: #1e1b4b;
+      padding: 15px 20px;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 17px;
+      margin-top: 14px;
+    }
+    .back-btn {
+      display: inline-block;
+      background: #1a73e8;
+      color: #ffffff;
+      padding: 10px 18px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 700;
+    }
+    .notes-page footer {
+      background: #0b4f8a;
+      color: #ffffff;
+      text-align: center;
+      padding: 16px 20px;
+      margin-top: 32px;
+    }
+  </style>
+</head>
+<body class="notes-page">
+
+  <header>
+    <h1>Education Path</h1>
+    <p>यूपी बोर्ड कक्षा 9 से 12 निःशुल्क अध्ययन सामग्री</p>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="class10.html">Class 10</a>
+      <a href="science10.html">Class 10 Science</a>
+    </nav>
+  </header>
+
+  <main class="notes-container">
+    <div class="chapter-banner">
+      <h2>अध्याय 5: जैव प्रक्रम (Life Processes)</h2>
+      <div class="badge-row">
+        <span>कक्षा 10 विज्ञान</span>
+        <span>यूपी बोर्ड हिंदी माध्यम</span>
+        <span>Full Detailed Notes</span>
+        <span>20 MCQ + 15 प्रश्न-उत्तर</span>
+      </div>
+    </div>
+
+    <div class="toc-box">
+      <strong>विषय-सूची (त्वरित नेविगेशन):</strong>
+      <ul>
+        <li><a href="#notes">1. अध्याय के सम्पूर्ण विस्तृत नोट्स (पोषण, श्वसन, परिवहन, उत्सर्जन)</a></li>
+        <li><a href="#formulas">2. महत्वपूर्ण परिभाषाएँ एवं सूत्र तालिका</a></li>
+        <li><a href="#mcq-section">3. 20 Most Expected MCQs — इंटरैक्टिव टेस्ट</a></li>
+        <li><a href="#short-section">4. 10 महत्वपूर्ण लघु उत्तरीय प्रश्न (उत्तर सहित)</a></li>
+        <li><a href="#long-section">5. 5 महत्वपूर्ण दीर्घ उत्तरीय प्रश्न (उत्तर सहित)</a></li>
+        <li><a href="#exam-prep">6. परीक्षा की विशेष तैयारी व त्वरित रिवीजन</a></li>
+      </ul>
+    </div>
+
+    <section id="notes">
+      <h3 class="section-heading">1. अध्याय के सम्पूर्ण विस्तृत नोट्स</h3>
+
+      <h4 class="sub-heading">(क) जैव प्रक्रम क्या हैं? एवं पोषण (Nutrition)</h4>
+      <p><strong>परिचय:</strong> सजीवों में अनुरक्षण (Maintenance) कार्य निरंतर चलते रहते हैं, भले ही वे सो रहे हों या विश्राम कर रहे हों। वे सभी प्रक्रम जो सम्मिलित रूप से जीव के अनुरक्षण का कार्य करते हैं, <strong>जैव प्रक्रम (Life Processes)</strong> कहलाते हैं — जैसे पोषण, श्वसन, परिवहन और उत्सर्जन।</p>
+      <p><strong>पोषण (Nutrition):</strong> भोजन ग्रहण करने तथा उससे ऊर्जा प्राप्त करने की प्रक्रिया।</p>
+      <ul>
+        <li><strong>स्वपोषी पोषण (Autotrophic):</strong> हरे पौधे, शैवाल व कुछ जीवाणु सूर्य के प्रकाश व क्लोरोफिल की उपस्थिति में अकार्बनिक पदार्थों (CO₂ व H₂O) से ग्लूकोज बनाते हैं। <strong>रंध्र (Stomata)</strong> के खुलने-बंद होने का नियंत्रण द्वार कोशिकाओं (Guard cells) में जल के प्रवेश/निर्गम से होता है।</li>
+        <li><strong>विषमपोषी पोषण (Heterotrophic):</strong> प्राणी व कवक भोजन के लिए अन्य जीवों पर निर्भर रहते हैं। इसके तीन रूप हैं — प्राणीसम (अमीबा, मनुष्य), मृतोपजीवी (फफूँद/यीस्ट), परजीवी (अमरबेल, जूँ, फीताकृमि)।</li>
+      </ul>
+      <div class="equation-box">
+        6CO₂ + 12H₂O ──(क्लोरोफिल, सूर्य प्रकाश)──→ C₆H₁₂O₆ + 6O₂ + 6H₂O
+      </div>
+      <p><strong>मानव पाचन तंत्र (मुख्य बिंदु):</strong> मुख में लार ग्रंथियों का <strong>लार एमाइलेज</strong> मंड (स्टार्च) को शर्करा में तोड़ता है। आमाशय में <strong>HCl</strong> माध्यम अम्लीय बनाता व जीवाणु नष्ट करता है, <strong>पेप्सिन</strong> प्रोटीन का पाचन करता है, तथा <strong>श्लेष्मा</strong> आमाशय के अस्तर की रक्षा करती है। क्षुद्रांत्र (दीर्घतम भाग, जहाँ <strong>दीर्घरोम/Villi</strong> अवशोषण क्षेत्र बढ़ाते हैं) में यकृत का <strong>पित्त रस</strong> वसा का पायसीकरण (इमल्सीकरण) करता है तथा अग्न्याशयिक व आंत्र रस कार्बोहाइड्रेट, प्रोटीन व वसा का पूर्ण पाचन करते हैं।</p>
+
+      <h4 class="sub-heading">(ख) श्वसन (Respiration)</h4>
+      <p>भोजन से ऊर्जा मुक्त करने की जैविक प्रक्रिया। कोशिका द्रव्य में ग्लूकोज (6-कार्बन) टूटकर <strong>पाइरूवेट</strong> (3-कार्बन) बनाता है। इसके आगे के तीन पथ हैं:</p>
+      <table class="notes-table">
+        <thead>
+          <tr><th>श्वसन का प्रकार</th><th>स्थान</th><th>उत्पाद व ऊर्जा</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>अवायवीय (ऑक्सीजन के अभाव में)</strong></td><td>यीस्ट (किण्वन)</td><td>एथेनॉल + CO₂ + कम ऊर्जा</td></tr>
+          <tr><td><strong>ऑक्सीजन का अभाव</strong></td><td>पेशी कोशिकाएँ (अधिक व्यायाम)</td><td>लैक्टिक अम्ल (3-C) + कम ऊर्जा (ऐंठन का कारण)</td></tr>
+          <tr><td><strong>वायवीय (ऑक्सीजन की उपस्थिति में)</strong></td><td>माइटोकॉन्ड्रिया</td><td>CO₂ + H₂O + अधिक ऊर्जा (ATP के रूप में)</td></tr>
+        </tbody>
+      </table>
+      <p><strong>ATP (एडेनोसिन ट्राइफॉस्फेट):</strong> कोशिका की ऊर्जा मुद्रा; अंतिम फॉस्फेट बंध टूटने से ~30.5 kJ/mol ऊर्जा मुक्त होती है। मानव में गैसीय विनिमय फेफड़ों की <strong>कूपिकाओं (Alveoli)</strong> में होता है; रुधिर का <strong>हीमोग्लोबिन</strong> ऑक्सीजन का परिवहन करता है।</p>
+
+      <h4 class="sub-heading">(ग) संवहन / परिवहन (Transportation)</h4>
+      <ul>
+        <li><strong>मानव परिसंचरण तंत्र:</strong> हृदय एक पेशीय पंप है जिसके चार कक्ष (दायाँ/बायाँ आलिंद व निलय) होते हैं। फुफ्फुस शिरा ऑक्सीजनित रुधिर बाएँ आलिंद में लाती है; महाधमनी शरीर में भेजती है। प्रत्येक चक्र में रुधिर हृदय से दो बार गुजरता है — इसे <strong>दोहरा परिसंचरण</strong> कहते हैं।</li>
+        <li><strong>धमनी बनाम शिरा:</strong> धमनियाँ रुधिर को हृदय से अंगों तक ले जाती हैं (मोटी, लचीली भित्ति; फुफ्फुस धमनी अपवाद); शिराएँ अंगों से हृदय तक लाती हैं (वाल्व उपस्थित; फुफ्फुस शिरा अपवाद)।</li>
+        <li><strong>लसीका (Lymph):</strong> ऊतक द्रव का भाग; पची हुई वसा का अवशोषण करता है।</li>
+        <li><strong>पादपों में परिवहन:</strong> <strong>जाइलम</strong> जल व खनिजों को जड़ों से ऊपर ले जाता है (वाष्पोत्सर्जन खिंचाव से); <strong>फ्लोएम</strong> भोजन (सुक्रोज/अमीनो अम्ल) का स्थानांतरण (स्थानांतरण — ATP ऊर्जा से) करता है।</li>
+      </ul>
+
+      <h4 class="sub-heading">(घ) उत्सर्जन (Excretion)</h4>
+      <p>उपापचयी अपशिष्ट पदार्थों को शरीर से बाहर निकालने की प्रक्रिया। मानव में एक जोड़ा <strong>वृक्क (Kidney)</strong>, मूत्रवाहिनी, मूत्राशय और मूत्रमार्ग होते हैं। वृक्क की संरचनात्मक व क्रियात्मक इकाई <strong>नेफ्रॉन (वृक्काणु)</strong> है, जिसके कपनुमा <strong>बोमन संपुट</strong> में केशिका गुच्छ (ग्लोमेरुलस) रुधिर छानकर मूत्र बनाता है। पादपों में O₂, अतिरिक्त जल (वाष्पोत्सर्जन), रेजिन, गोंद व छाल के माध्यम से उत्सर्जन होता है।</p>
+    </section>
+
+    <section id="formulas">
+      <h3 class="section-heading">2. महत्वपूर्ण परिभाषाएँ एवं सूत्र तालिका</h3>
+      <ul>
+        <li><strong>जैव प्रक्रम:</strong> जीव के अनुरक्षण के लिए आवश्यक सभी प्रक्रम (पोषण, श्वसन, परिवहन, उत्सर्जन)।</li>
+        <li><strong>प्रकाश संश्लेषण:</strong> क्लोरोफिल व सूर्य प्रकाश की उपस्थिति में CO₂ व H₂O से कार्बोहाइड्रेट संश्लेषण।</li>
+        <li><strong>वाष्पोत्सर्जन:</strong> पौधों के वायवीय भागों से जल का वाष्प के रूप में निकलना।</li>
+        <li><strong>उत्सर्जन:</strong> शरीर से हानिकारक नाइट्रोजनी/उपापचयी अपशिष्टों का निष्कासन।</li>
+      </ul>
+      <table class="notes-table">
+        <thead>
+          <tr><th>अवधारणा / समीकरण</th><th>रूप</th><th>अर्थ</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>प्रकाश संश्लेषण</td><td><code>6CO₂ + 12H₂O → C₆H₁₂O₆ + 6O₂ + 6H₂O</code></td><td>ग्लूकोज निर्माण व O₂ विमोचन</td></tr>
+          <tr><td>वायवीय श्वसन</td><td><code>C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + ऊर्जा (ATP)</code></td><td>पूर्ण ऑक्सीकरण</td></tr>
+          <tr><td>ऊर्जा मुद्रा</td><td><code>ADP + Pi + ऊर्जा → ATP</code></td><td>कोशिका में ऊर्जा संचयन</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="mcq-section">
+      <h3 class="section-heading">3. 20 Most Expected MCQs — यूपी बोर्ड परीक्षा पैटर्न</h3>
+      <div id="mcq-list"></div>
+      <button class="quiz-btn" onclick="evaluateMCQs()">सभी 20 MCQ का स्कोर जाँचें</button>
+      <button class="quiz-btn reset-btn" onclick="resetMCQs()">रीसेट करें</button>
+      <div id="mcq-summary" class="quiz-summary">स्कोर: अभी जाँचा नहीं गया (0 / 20)</div>
+    </section>
+
+    <section id="short-section">
+      <h3 class="section-heading">4. 10 महत्वपूर्ण लघु उत्तरीय प्रश्न (उत्तर सहित)</h3>
+      <div id="short-list"></div>
+    </section>
+
+    <section id="long-section">
+      <h3 class="section-heading">5. 5 महत्वपूर्ण दीर्घ उत्तरीय प्रश्न (उत्तर सहित)</h3>
+      <div id="long-list"></div>
+    </section>
+
+    <section id="exam-prep">
+      <h3 class="section-heading">6. परीक्षा की विशेष तैयारी (UP Board Special)</h3>
+      <div class="exam-prep-box">
+        <p><strong>1. सबसे महत्वपूर्ण 10 टॉपिक्स:</strong> प्रकाश संश्लेषण, रंध्र क्रियाविधि, अमीबा पोषण, लार/HCl/पित्त की भूमिका, श्वसन के तीनों पथ, कूपिका व हीमोग्लोबिन, दोहरा परिसंचरण, धमनी-शिरा अंतर, जाइलम-फ्लोएम, नेफ्रॉन संरचना।</p>
+        <p><strong>2. ध्यान देने योग्य परिभाषाएँ:</strong> जैव प्रक्रम, पाइरूवेट विखंडन, दोहरा परिसंचरण, वाष्पोत्सर्जन, नेफ्रॉन।</p>
+        <p><strong>3. सामान्य गलतियाँ:</strong> पित्त रस का निर्माण पित्ताशय में लिखना (यकृत में बनता है); फुफ्फुस धमनी व शिरा के रुधिर प्रकार में भ्रम; जाइलम व फ्लोएम की दिशा उलटना।</p>
+        <p><strong>4. त्वरित रिवीजन:</strong> पोषण → पाइरूवेट → ATP → दोहरा परिसंचरण → नेफ्रॉन मूत्र।</p>
+      </div>
+    </section>
+
+    <div style="margin-top: 26px;">
+      <a class="back-btn" href="science10.html">← कक्षा 10 विज्ञान के अध्यायों पर वापस जाएँ</a>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Education Path. सर्वाधिकार सुरक्षित।</p>
+  </footer>
+
+  <script>
+    const mcqData = [
+      ["वृक्क की संरचनात्मक एवं क्रियात्मक इकाई है —", ["न्यूरॉन", "नेफ्रॉन", "कूपिका", "आलिंद"], "b", "नेफ्रॉन रुधिर छानकर मूत्र निर्माण करता है।"],
+      ["पित्त रस (Bile) का निर्माण कहाँ होता है?", ["पित्ताशय", "यकृत (Liver)", "अग्न्याशय", "आमाशय"], "b", "यकृत पित्त बनाता है, पित्ताशय में संग्रहीत होता है।"],
+      ["पादपों में जल एवं खनिजों के परिवहन के लिए उत्तरदायी ऊतक है —", ["फ्लोएम", "जाइलम", "पैरेनकाइमा", "कॉलनकाइमा"], "b", "जाइलम जड़ों से पत्तियों तक जल पहुँचाता है।"],
+      ["मनुष्य में ऑक्सीजन का परिवहन मुख्यतः किसके द्वारा होता है?", ["प्लाज्मा", "हीमोग्लोबिन", "प्लेटलेट्स", "लसीका"], "b", "RBC के हीमोग्लोबिन से ऑक्सीहीमोग्लोबिन बनता है।"],
+      ["ग्लूकोज का पाइरूवेट में विखंडन कहाँ होता है?", ["माइटोकॉन्ड्रिया", "कोशिका द्रव्य", "हरितलवक", "केंद्रक"], "b", "ग्लाइकोलिसिस की प्रथम अवस्था कोशिका द्रव्य में होती है।"],
+      ["अधिक व्यायाम के समय पेशियों में किसके संचय से ऐंठन होती है?", ["एथेनॉल", "लैक्टिक अम्ल", "यूरिया", "ग्लूकोज"], "b", "ऑक्सीजन के अभाव में लैक्टिक अम्ल बनता है।"],
+      ["प्रकाश संश्लेषण में मुक्त ऑक्सीजन का स्रोत है —", ["CO₂", "जल (H₂O)", "क्लोरोफिल", "ग्लूकोज"], "b", "प्रकाश-अपघटन से जल टूटकर O₂ मुक्त करता है।"],
+      ["हृदय के किस कक्ष में ऑक्सीजनित रुधिर प्रवेश करता है?", ["दायाँ आलिंद", "बायाँ आलिंद", "दायाँ निलय", "बायाँ निलय"], "b", "फुफ्फुस शिरा बाएँ आलिंद में शुद्ध रुधिर लाती है।"],
+      ["क्षुद्रांत्र में अवशोषण बढ़ाने वाली संरचनाएँ हैं —", ["रंध्र", "दीर्घरोम (Villi)", "नेफ्रॉन", "वाल्व"], "b", "दीर्घरोम पृष्ठीय क्षेत्रफल बढ़ाते हैं।"],
+      ["अमीबा में भोजन ग्रहण किसके द्वारा होता है?", ["मुख", "कूटपाद (Pseudopodia)", "पक्ष्माभ", "कशाभ"], "b", "कूटपाद भोजन को घेरकर खाद्य रिक्तिका बनाते हैं।"],
+      ["रंध्र के खुलने व बंद होने का नियंत्रण करती हैं —", ["सहायक कोशिकाएँ", "द्वार कोशिकाएँ", "चालनी नलिकाएँ", "रक्षी परत"], "b", "जल दाब से द्वार कोशिकाएँ खुलती-बंद होती हैं।"],
+      ["कोशिका की ऊर्जा मुद्रा (Energy Currency) है —", ["DNA", "ATP", "RNA", "NADP"], "b", "ATP ऊर्जा संचित व मुक्त करता है।"],
+      ["आमाशय में प्रोटीन का पाचन करने वाला एंजाइम है —", ["एमाइलेज", "पेप्सिन", "लाइपेज", "ट्रिप्सिन"], "b", "अम्लीय माध्यम में पेप्सिन सक्रिय होता है।"],
+      ["किस शिरा में ऑक्सीजनित रुधिर बहता है?", ["महाशिरा", "फुफ्फुस शिरा", "वृक्क शिरा", "यकृत शिरा"], "b", "फेफड़ों से हृदय में आने वाली शिरा।"],
+      ["पौधों में भोजन का स्थानांतरण किस रूप में होता है?", ["मंड", "सुक्रोज", "सेलुलोज", "ग्लाइकोजन"], "b", "फ्लोएम द्वारा सुक्रोज का परिवहन होता है।"],
+      ["रुधिर का थक्का बनाने में सहायक कोशिकाएँ हैं —", ["RBC", "प्लेटलेट्स (बिंबाणु)", "लिम्फोसाइट", "मोनोसाइट"], "b", "प्लेटलेट्स रक्तस्राव रोकते हैं।"],
+      ["वाष्पोत्सर्जन किस भाग से अधिक होता है?", ["जड़", "पत्तियों के रंध्र", "बीज", "काष्ठ"], "b", "अधिकांश जल वाष्प रंध्रों से निकलता है।"],
+      ["यीस्ट में अवायवीय श्वसन के उत्पाद हैं —", ["लैक्टिक अम्ल + CO₂", "एथेनॉल + CO₂", "जल + CO₂", "केवल ATP"], "b", "किण्वन से एथेनॉल व CO₂ बनते हैं।"],
+      ["बोमन संपुट किस अंग का भाग है?", ["हृदय", "नेफ्रॉन (वृक्क)", "फेफड़ा", "मस्तिष्क"], "b", "यह नेफ्रॉन का प्रारंभिक कपनुमा भाग है।"],
+      ["वसा का इमल्सीकरण (पायसीकरण) करता है —", ["लार", "पित्त लवण", "HCl", "पेप्सिन"], "b", "पित्त लवण बड़ी वसा बूंदों को छोटे कणों में तोड़ते हैं।"]
+    ];
+
+    const shortData = [
+      ["1. स्वपोषी एवं विषमपोषी पोषण में अंतर लिखिए।", "स्वपोषी जीव CO₂ व H₂O से स्वयं भोजन बनाते हैं (जैसे हरे पौधे), जबकि विषमपोषी जीव अन्य जीवों से प्राप्त कार्बनिक पदार्थों पर निर्भर रहते हैं (जैसे जंतु)।"],
+      ["2. आमाशय में हाइड्रोक्लोरिक अम्ल (HCl) के दो कार्य लिखिए।", "(1) माध्यम को अम्लीय बनाकर पेप्सिन एंजाइम को सक्रिय करता है; (2) भोजन के साथ आए हानिकारक जीवाणुओं को नष्ट करता है।"],
+      ["3. वायवीय एवं अवायवीय श्वसन में मुख्य अंतर क्या है?", "वायवीय श्वसन O₂ की उपस्थिति में होता है (पूर्ण विखंडन, अधिक ATP), जबकि अवायवीय श्वसन O₂ के अभाव में होता है (अपूर्ण विखंडन, कम ऊर्जा)।"],
+      ["4. धमनी और शिरा में दो अंतर बताइए।", "(1) धमनियाँ हृदय से अंगों तक रुधिर ले जाती हैं, शिराएँ अंगों से हृदय तक लाती हैं; (2) धमनियों की भित्ति मोटी व लचीली होती है, शिराओं में वाल्व होते हैं।"],
+      ["5. वाष्पोत्सर्जन का पौधों में क्या महत्व है?", "यह जल व खनिजों के ऊपर चढ़ने में खिंचाव उत्पन्न करता है, ताप नियमन करता है तथा पत्तियों में गैसीय विनिमय में सहायक है।"],
+      ["6. द्विखंडन और बहुखंडन में क्या अंतर है?", "द्विखंडन में एक कोशिका विभाजित होकर दो संतति कोशिकाएँ बनाती है (अमीबा), बहुखंडन में अनेक संतति कोशिकाएँ एक साथ बनती हैं (प्लाज्मोडियम)।"],
+      ["7. लसीका (Lymph) के दो कार्य लिखिए।", "(1) क्षुद्रांत्र से पची हुई वसा का अवशोषण व परिवहन; (2) अतिरिक्त ऊतक द्रव को पुनः रुधिर प्रवाह में लौटाना।"],
+      ["8. मनुष्य में दोहरा परिसंचरण क्यों आवश्यक है?", "ऑक्सीजनित व विऑक्सीजनित रुधिर को अलग रखने से ऊतकों को तीव्र ऑक्सीजन आपूर्ति व उच्च शारीरिक ताप नियमन संभव होता है।"],
+      ["9. पादपों में उत्सर्जन की दो विधियाँ लिखिए।", "(1) अतिरिक्त जल का वाष्पोत्सर्जन द्वारा निष्कासन; (2) अपशिष्टों का रिक्तिकाओं, पत्तियों, रेजिन व गोंद के रूप में संचय/त्याग।"],
+      ["10. कृत्रिम वृक्क (अपोहन / Dialysis) क्या है?", "वृक्क विफलता की स्थिति में रुधिर से नाइट्रोजनी अपशिष्टों को अर्धपारगम्य झिल्ली द्वारा छानकर बाहर निकालने की विधि।"]
+    ];
+
+    const longData = [
+      ["1. मानव पाचन तंत्र के प्रमुख अंगों तथा उनमें स्रावित पाचक रसों/एंजाइमों का वर्णन कीजिए।", "मुख में लार एमाइलेज मंड को शर्करा में बदलता है। ग्रसिका से भोजन आमाशय में जाता है, जहाँ HCl, पेप्सिन (प्रोटीन पाचन) व श्लेष्मा कार्य करते हैं। क्षुद्रांत्र में यकृत का पित्त (वसा पायसीकरण), अग्न्याशयिक रस (ट्रिप्सिन, एमाइलेज, लाइपेज) व आंत्र रस मिलकर पूर्ण पाचन करते हैं; दीर्घरोम द्वारा अवशोषण होता है।"],
+      ["2. ग्लूकोज के ऑक्सीकरण के विभिन्न पथों का वर्णन कीजिए तथा वायवीय व अवायवीय श्वसन की तुलना कीजिए।", "कोशिका द्रव्य में ग्लूकोज (6-C) → पाइरूवेट (3-C)। (i) यीस्ट में O₂ के अभाव में एथेनॉल + CO₂ + ऊर्जा; (ii) पेशियों में O₂ की कमी से लैक्टिक अम्ल + ऊर्जा; (iii) माइटोकॉन्ड्रिया में O₂ की उपस्थिति में CO₂ + H₂O + अधिक ATP।"],
+      ["3. मानव हृदय की संरचना एवं कार्यविधि (दोहरा परिसंचरण) समझाइए।", "हृदय के चार कक्ष होते हैं। शरीर से विऑक्सीजनित रुधिर दाएँ आलिंद → दाएँ निलय → फुफ्फुस धमनी द्वारा फेफड़ों में जाता है। वहाँ ऑक्सीजनित होकर फुफ्फुस शिरा से बाएँ आलिंद → बाएँ निलय → महाधमनी द्वारा शरीर में जाता है। एक चक्र में दो बार हृदय से गुजरना दोहरा परिसंचरण है।"],
+      ["4. पादपों में जल एवं भोजन के परिवहन की क्रियाविधि स्पष्ट कीजिए।", "जल परिवहन जाइलम वाहिकाओं/वाहिनिकाओं द्वारा मूलदाब व वाष्पोत्सर्जन खिंचाव से होता है। भोजन का स्थानांतरण फ्लोएम की चालनी नलिकाओं द्वारा ATP ऊर्जा खर्च करके सुक्रोज के रूप में होता है।"],
+      ["5. मानव उत्सर्जन तंत्र एवं नेफ्रॉन की कार्यविधि का विस्तृत वर्णन कीजिए।", "वृक्क, मूत्रवाहिनी, मूत्राशय व मूत्रमार्ग उत्सर्जन तंत्र बनाते हैं। नेफ्रॉन के ग्लोमेरुलस में दाब-निस्यंदन से छनित द्रव बनता है; नलिका में उपयोगी जल, ग्लूकोज व लवण का पुनरवशोषण होता है तथा अपशिष्ट मूत्र के रूप में बाहर निकलते हैं।"]
+    ];
+
+    const mcqList = document.getElementById("mcq-list");
+    mcqData.forEach((item, idx) => {
+      const qNum = idx + 1;
+      const opts = ["a", "b", "c", "d"].map((key, i) =>
+        `<label><input type="radio" name="mcq${idx}" value="${key}"> (${key.toUpperCase()}) ${item[1][i]}</label>`
+      ).join("");
+      mcqList.innerHTML += `
+        <div class="mcq-item">
+          <p><strong>प्र.${qNum}. ${item[0]}</strong></p>
+          ${opts}
+          <div id="fb${idx}" class="mcq-feedback"></div>
+        </div>`;
+    });
+
+    function evaluateMCQs() {
+      let score = 0;
+      mcqData.forEach((item, idx) => {
+        const chosen = document.querySelector(`input[name="mcq${idx}"]:checked`);
+        const fb = document.getElementById(`fb${idx}`);
+        if (chosen && chosen.value === item[2]) {
+          score++;
+          fb.style.color = "#15803d";
+          fb.textContent = `सही! (${item[2].toUpperCase()}) — ${item[3]}`;
+        } else {
+          fb.style.color = "#b91c1c";
+          fb.textContent = `गलत/अनुत्तरित। सही उत्तर: (${item[2].toUpperCase()}) — ${item[3]}`;
+        }
+      });
+      document.getElementById("mcq-summary").textContent = `आपका स्कोर: ${score} / 20`;
+    }
+
+    function resetMCQs() {
+      mcqData.forEach((_, idx) => {
+        document.querySelectorAll(`input[name="mcq${idx}"]`).forEach(el => {
+          el.checked = false;
+        });
+        document.getElementById(`fb${idx}`).textContent = "";
+      });
+      document.getElementById("mcq-summary").textContent = "स्कोर: अभी जाँचा नहीं गया (0 / 20)";
+    }
+
+    const shortList = document.getElementById("short-list");
+    shortData.forEach(([q, a]) => {
+      shortList.innerHTML += `
+        <div class="qa-box">
+          <p><strong>${q}</strong></p>
+          <details><summary>उत्तर देखें</summary><p>${a}</p></details>
+        </div>`;
+    });
+
+    const longList = document.getElementById("long-list");
+    longData.forEach(([q, a]) => {
+      longList.innerHTML += `
+        <div class="long-box">
+          <p><strong>${q}</strong></p>
+          <details><summary>विस्तृत उत्तर देखें</summary><p>${a}</p></details>
+        </div>`;
+    });
+  </script>
+</body>
+</html>

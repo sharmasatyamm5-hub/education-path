@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>रासायनिक अभिक्रियाएँ एवं समीकरण - संपूर्ण नोट्स व प्रश्न बैंक | Education Path</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body.notes-page {
+      font-family: "Nirmala UI", "Mangal", Arial, sans-serif;
+      background: linear-gradient(135deg, #eef4ff 0%, #f8f0ff 50%, #eefcf7 100%);
+      color: #1e293b;
+      margin: 0;
+      padding: 0;
+      line-height: 1.7;
+    }
+    .notes-page header {
+      background: linear-gradient(135deg, #0b4f8a, #1976d2);
+      color: #ffffff;
+      padding: 20px;
+      text-align: center;
+    }
+    .notes-page header h1 {
+      margin: 0 0 6px 0;
+      font-size: 30px;
+    }
+    .notes-page header p {
+      margin: 0 0 12px 0;
+      color: #e3f2fd;
+    }
+    .notes-page nav a {
+      color: #ffffff;
+      text-decoration: none;
+      padding: 6px 14px;
+      border-radius: 6px;
+      background: rgba(255, 255, 255, 0.16);
+      font-weight: 600;
+      margin: 0 4px;
+      display: inline-block;
+    }
+    .notes-container {
+      max-width: 980px;
+      margin: 24px auto;
+      padding: 30px;
+      background: #ffffff;
+      border-radius: 16px;
+      box-shadow: 0 10px 30px rgba(26, 115, 232, 0.14);
+      border-top: 6px solid #1a73e8;
+    }
+    .chapter-banner {
+      background: linear-gradient(135deg, #1a73e8, #6c5ce7);
+      color: #ffffff;
+      padding: 22px 25px;
+      border-radius: 12px;
+      margin-bottom: 20px;
+    }
+    .chapter-banner h2 {
+      margin: 0 0 10px 0;
+      font-size: 26px;
+      color: #ffffff;
+    }
+    .badge-row span {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.22);
+      padding: 4px 12px;
+      border-radius: 20px;
+      font-size: 13px;
+      margin-right: 8px;
+      margin-top: 4px;
+    }
+    .toc-box {
+      background: linear-gradient(to right, #eff6ff, #f5f3ff);
+      border: 1px solid #c7d2fe;
+      border-left: 5px solid #4f46e5;
+      padding: 16px 22px;
+      border-radius: 10px;
+      margin: 16px 0;
+    }
+    .toc-box a {
+      color: #3730a3;
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .section-heading {
+      background: linear-gradient(to right, #1a73e8, #00b4d8);
+      color: #ffffff;
+      padding: 11px 16px;
+      border-radius: 8px;
+      margin-top: 26px;
+      font-size: 21px;
+    }
+    .sub-heading {
+      color: #1e40af;
+      border-bottom: 2px dashed #93c5fd;
+      padding-bottom: 4px;
+      margin-top: 20px;
+      font-size: 18px;
+    }
+    .equation-box {
+      background: #ecfdf5;
+      border: 1px solid #a7f3d0;
+      border-left: 5px solid #10b981;
+      color: #065f46;
+      padding: 12px 16px;
+      border-radius: 8px;
+      margin: 12px 0;
+      font-family: Consolas, monospace;
+      font-size: 16px;
+      font-weight: 700;
+    }
+    .tip-box {
+      background: #fffbeb;
+      border: 1px solid #fde68a;
+      border-left: 5px solid #f59e0b;
+      color: #92400e;
+      padding: 14px 18px;
+      border-radius: 8px;
+      margin: 14px 0;
+    }
+    table.notes-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 14px 0;
+    }
+    table.notes-table th {
+      background: linear-gradient(to right, #2563eb, #7c3aed);
+      color: #ffffff;
+      padding: 12px;
+      text-align: left;
+    }
+    table.notes-table td {
+      border: 1px solid #e2e8f0;
+      padding: 11px;
+    }
+    table.notes-table tr:nth-child(even) {
+      background: #f8fafc;
+    }
+    .mcq-item {
+      background: #f8faff;
+      border: 1px solid #dbeafe;
+      border-left: 5px solid #3b82f6;
+      padding: 14px 18px;
+      border-radius: 10px;
+      margin: 12px 0;
+    }
+    .mcq-item label {
+      display: block;
+      padding: 7px 12px;
+      margin: 6px 0;
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    .mcq-feedback {
+      margin-top: 8px;
+      font-weight: 700;
+      font-size: 14px;
+    }
+    .qa-box {
+      background: #fdf4ff;
+      border: 1px solid #f5d0fe;
+      border-left: 5px solid #c026d3;
+      padding: 14px 18px;
+      border-radius: 10px;
+      margin: 12px 0;
+    }
+    .long-box {
+      background: #fff7ed;
+      border: 1px solid #fed7aa;
+      border-left: 5px solid #ea580c;
+      padding: 14px 18px;
+      border-radius: 10px;
+      margin: 12px 0;
+    }
+    details summary {
+      cursor: pointer;
+      font-weight: 700;
+      color: #6d28d9;
+      margin-top: 6px;
+    }
+    .quiz-btn {
+      background: linear-gradient(to right, #16a34a, #059669);
+      color: #ffffff;
+      border: none;
+      padding: 12px 22px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 15px;
+      font-weight: 700;
+      margin-right: 10px;
+      margin-top: 10px;
+    }
+    .reset-btn {
+      background: linear-gradient(to right, #ef4444, #dc2626);
+    }
+    .quiz-summary {
+      background: linear-gradient(to right, #dbeafe, #e0e7ff);
+      border: 2px solid #6366f1;
+      color: #1e1b4b;
+      padding: 15px 20px;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 17px;
+      margin-top: 14px;
+    }
+    .back-btn {
+      display: inline-block;
+      background: #1a73e8;
+      color: #ffffff;
+      padding: 10px 18px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 700;
+    }
+    .notes-page footer {
+      background: #0b4f8a;
+      color: #ffffff;
+      text-align: center;
+      padding: 16px 20px;
+      margin-top: 32px;
+    }
+  </style>
+</head>
+<body class="notes-page">
+
+  <header>
+    <h1>Education Path</h1>
+    <p>यूपी बोर्ड कक्षा 9 से 12 निःशुल्क अध्ययन सामग्री</p>
+    <nav>
+      <a href="index.html">मुख्य पृष्ठ</a>
+      <a href="class10.html">कक्षा 10</a>
+      <a href="science10.html">कक्षा 10 विज्ञान</a>
+    </nav>
+  </header>
+
+  <main class="notes-container">
+    <div class="chapter-banner">
+      <h2>अध्याय 1: रासायनिक अभिक्रियाएँ एवं समीकरण</h2>
+      <div class="badge-row">
+        <span>कक्षा 10 विज्ञान</span>
+        <span>यूपी बोर्ड हिंदी माध्यम</span>
+        <span>विस्तृत नोट्स</span>
+        <span>30 MCQ + 20 प्रश्न-उत्तर</span>
+      </div>
+    </div>
+
+    <div class="toc-box">
+      <strong>विषय-सूची (त्वरित नेविगेशन):</strong>
+      <ul>
+        <li><a href="#notes">1. विस्तृत अध्याय नोट्स</a></li>
+        <li><a href="#mcq-section">2. 30 बहुविकल्पीय प्रश्न (MCQ) — इंटरैक्टिव टेस्ट</a></li>
+        <li><a href="#short-section">3. 15 लघु उत्तरीय प्रश्न (उत्तर सहित)</a></li>
+        <li><a href="#long-section">4. 5 दीर्घ उत्तरीय प्रश्न (उत्तर सहित)</a></li>
+      </ul>
+    </div>
+
+    <section id="notes">
+      <h3 class="section-heading">1. विस्तृत अध्याय नोट्स</h3>
+
+      <h4 class="sub-heading">(क) रासायनिक अभिक्रिया एवं भौतिक/रासायनिक परिवर्तन</h4>
+      <p>भौतिक परिवर्तन में पदार्थ की अवस्था या आकार बदलता है पर नया पदार्थ नहीं बनता (जैसे बर्फ का पिघलना)। रासायनिक परिवर्तन में नए रासायनिक गुणों वाला नया पदार्थ बनता है (जैसे लोहे पर जंग लगना)।</p>
+      <ul>
+        <li><strong>अवस्था में परिवर्तन:</strong> मोमबत्ती का जलना।</li>
+        <li><strong>रंग में परिवर्तन:</strong> कॉपर सल्फेट के विलयन में लोहे की कील डालने पर नीले रंग का हल्का हरा होना।</li>
+        <li><strong>गैस का निकलना:</strong> Zn + H₂SO₄ → ZnSO₄ + H₂↑</li>
+        <li><strong>तापमान में परिवर्तन:</strong> CaO + H₂O → Ca(OH)₂ + ऊष्मा।</li>
+        <li><strong>अवक्षेप बनना:</strong> Na₂SO₄ + BaCl₂ → BaSO₄↓ (सफेद अवक्षेप) + 2NaCl</li>
+      </ul>
+
+      <h4 class="sub-heading">(ख) रासायनिक समीकरण एवं संतुलन (हिट-एंड-ट्रायल विधि)</h4>
+      <p>द्रव्यमान संरक्षण के नियम के अनुसार अभिकारकों व उत्पादों में प्रत्येक तत्व के परमाणुओं की संख्या समान होनी चाहिए।</p>
+      <div class="equation-box">
+        असंतुलित: Fe + H₂O → Fe₃O₄ + H₂<br>
+        संतुलित: 3Fe + 4H₂O → Fe₃O₄ + 4H₂
+      </div>
+      <div class="tip-box">
+        <strong>परीक्षा टिप:</strong> (1) सभी सूत्रों को बॉक्स में मानें। (2) सबसे अधिक परमाणु वाले यौगिक से संतुलन शुरू करें। (3) अंत में H व O संतुलित करें। (4) भौतिक अवस्थाएँ (s, l, g, aq) लिखें।
+      </div>
+
+      <h4 class="sub-heading">(ग) रासायनिक अभिक्रियाओं के प्रकार</h4>
+      <table class="notes-table">
+        <thead>
+          <tr><th>प्रकार</th><th>परिभाषा / पहचान</th><th>उदाहरण</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>संयोजन</td><td>दो या अधिक अभिकारक → एक उत्पाद</td><td>C + O₂ → CO₂</td></tr>
+          <tr><td>वियोजन (तापीय/प्रकाशीय/विद्युत)</td><td>एक अभिकारक → दो या अधिक उत्पाद</td><td>2AgCl (सूर्य का प्रकाश) → 2Ag + Cl₂</td></tr>
+          <tr><td>विस्थापन</td><td>अधिक क्रियाशील तत्व कम क्रियाशील को हटाए</td><td>Fe + CuSO₄ → FeSO₄ + Cu</td></tr>
+          <tr><td>द्विविस्थापन</td><td>आयनों का परस्पर विनिमय</td><td>AgNO₃ + NaCl → AgCl↓ + NaNO₃</td></tr>
+          <tr><td>ऊष्माक्षेपी</td><td>ऊष्मा मुक्त होती है (जैसे श्वसन)</td><td>C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + ऊर्जा</td></tr>
+          <tr><td>ऊष्माशोषी</td><td>ऊष्मा अवशोषित होती है</td><td>N₂ + O₂ + ऊष्मा → 2NO</td></tr>
+        </tbody>
+      </table>
+
+      <h4 class="sub-heading">(घ) उपचयन, अपचयन एवं रेडॉक्स</h4>
+      <p>ऑक्सीजन का जुड़ना या हाइड्रोजन का हटना <strong>उपचयन</strong> है; ऑक्सीजन का हटना या हाइड्रोजन का जुड़ना <strong>अपचयन</strong> है। दोनों साथ हों तो <strong>रेडॉक्स</strong> (जैसे CuO + H₂ → Cu + H₂O)।</p>
+
+      <h4 class="sub-heading">(ङ) संक्षारण एवं विकृतगंधिता</h4>
+      <p><strong>संक्षारण:</strong> नमी/अम्ल से धातु का क्षय (उदाहरण: लोहे पर जंग, चाँदी पर काली परत Ag₂S, ताँबे पर हरी परत)। <strong>विकृतगंधिता:</strong> तेल/वसा का उपचयन; बचाव के लिए नाइट्रोजन गैस व वायुरोधी डिब्बे।</p>
+    </section>
+
+    <section id="mcq-section">
+      <h3 class="section-heading">2. 30 बहुविकल्पीय प्रश्न (MCQ) — सबसे संभावित</h3>
+      <div id="mcq-list"></div>
+      <button class="quiz-btn" onclick="evaluateMCQs()">सभी 30 MCQ का स्कोर जाँचें</button>
+      <button class="quiz-btn reset-btn" onclick="resetMCQs()">रीसेट करें</button>
+      <div id="mcq-summary" class="quiz-summary">स्कोर: अभी जाँचा नहीं गया (0 / 30)</div>
+    </section>
+
+    <section id="short-section">
+      <h3 class="section-heading">3. 15 लघु उत्तरीय प्रश्न (उत्तर सहित)</h3>
+      <div id="short-list"></div>
+    </section>
+
+    <section id="long-section">
+      <h3 class="section-heading">4. 5 दीर्घ उत्तरीय प्रश्न (उत्तर सहित)</h3>
+      <div id="long-list"></div>
+    </section>
+
+    <div style="margin-top: 26px;">
+      <a class="back-btn" href="science10.html">← कक्षा 10 विज्ञान के अध्यायों पर वापस जाएँ</a>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Education Path. सर्वाधिकार सुरक्षित।</p>
+  </footer>
+
+  <script>
+    const mcqData = [
+      ["Fe + CuSO₄ → FeSO₄ + Cu किस प्रकार की अभिक्रिया है?", ["संयोजन", "विस्थापन", "वियोजन", "द्विविस्थापन"], "b", "Fe, Cu से अधिक क्रियाशील है।"],
+      ["श्वसन किस प्रकार की अभिक्रिया है?", ["ऊष्माशोषी", "ऊष्माक्षेपी", "अपघटन", "अवक्षेपण"], "b", "ग्लूकोज के ऑक्सीकरण से ऊर्जा निकलती है।"],
+      ["रासायनिक समीकरण संतुलित किए जाते हैं —", ["द्रव्यमान संरक्षण नियम के लिए", "ताप घटाने के लिए", "रंग बदलने के लिए", "गैस रोकने के लिए"], "a", "दोनों ओर परमाणु संख्या समान रहती है।"],
+      ["AgCl को सूर्य के प्रकाश में रखने पर काला पड़ना किसका उदाहरण है?", ["संयोजन", "प्रकाशीय वियोजन", "विस्थापन", "उदासीनीकरण"], "b", "2AgCl → 2Ag + Cl₂"],
+      ["चिप्स की थैली में कौन-सी गैस भरी जाती है?", ["ऑक्सीजन", "नाइट्रोजन", "क्लोरीन", "हाइड्रोजन"], "b", "नाइट्रोजन अक्रियाशील है व विकृतगंधिता रोकती है।"],
+      ["जंग का रासायनिक सूत्र सामान्यतः लिखा जाता है —", ["FeO", "Fe₂O₃·xH₂O", "FeCl₃", "FeS"], "b", "जलयुक्त फेरिक ऑक्साइड।"],
+      ["निम्न में से कौन-सी अवक्षेपण अभिक्रिया है?", ["Na₂SO₄ + BaCl₂ → BaSO₄ + 2NaCl", "C + O₂ → CO₂", "CaCO₃ → CaO + CO₂", "Zn + H₂SO₄ → ZnSO₄ + H₂"], "a", "BaSO₄ का सफेद अवक्षेप बनता है।"],
+      ["CuO + H₂ → Cu + H₂O में किसका उपचयन हुआ?", ["CuO", "H₂", "Cu", "कोई नहीं"], "b", "H₂ से H₂O बना (ऑक्सीजन जुड़ा)।"],
+      ["CuO + H₂ → Cu + H₂O में किसका अपचयन हुआ?", ["CuO", "H₂", "H₂O", "O₂"], "a", "CuO से Cu बना (ऑक्सीजन हटा)।"],
+      ["बिना बुझे चूने का सूत्र है —", ["Ca(OH)₂", "CaO", "CaCO₃", "CaCl₂"], "b", "कैल्शियम ऑक्साइड।"],
+      ["बुझे हुए चूने का सूत्र है —", ["CaO", "Ca(OH)₂", "CaCO₃", "CaSO₄"], "b", "कैल्शियम हाइड्रॉक्साइड।"],
+      ["संगमरमर का रासायनिक सूत्र है —", ["CaCO₃", "CaO", "Ca(OH)₂", "Na₂CO₃"], "a", "कैल्शियम कार्बोनेट।"],
+      ["अभिकारक वे पदार्थ हैं जो —", ["अभिक्रिया में बनते हैं", "अभिक्रिया में भाग लेते हैं", "उत्प्रेरक होते हैं", "गैस होते हैं"], "b", "बाएँ ओर लिखे जाते हैं।"],
+      ["समीकरण में तीर (→) क्या दर्शाता है?", ["अभिक्रिया की दिशा", "तापमान", "दाब", "उत्प्रेरक"], "a", "अभिकारक से उत्पाद की दिशा।"],
+      ["2Mg + O₂ → 2MgO किस प्रकार की अभिक्रिया है?", ["वियोजन", "संयोजन", "विस्थापन", "द्विविस्थापन"], "b", "दो पदार्थ मिलकर एक बनाते हैं।"],
+      ["CaCO₃ → CaO + CO₂ है —", ["तापीय वियोजन", "विद्युत वियोजन", "संयोजन", "रेडॉक्स"], "a", "गर्म करने पर टूटता है।"],
+      ["जल के विद्युत अपघटन में कैथोड व एनोड पर गैस का अनुपात (H₂:O₂) है —", ["1:2", "2:1", "1:1", "4:1"], "b", "H₂O में हाइड्रोजन दुगुना होता है।"],
+      ["लोहे की कील को CuSO₄ में डालने पर विलयन का रंग हो जाता है —", ["गहरा नीला", "हल्का हरा", "लाल", "बैंगनी"], "b", "FeSO₄ बनता है।"],
+      ["विकृतगंधिता किससे संबंधित है?", ["धातुओं के क्षय", "तेल/वसा के उपचयन", "अम्ल-क्षार", "उर्ध्वपातन"], "b", "खाद्य पदार्थों का खराब होना।"],
+      ["उपचयन वह प्रक्रम है जिसमें —", ["O जुड़ता है", "H जुड़ता है", "इलेक्ट्रॉन जुड़ते हैं", "कोई नहीं"], "a", "ऑक्सीजन का जुड़ना या H का हटना।"],
+      ["अपचयन वह प्रक्रम है जिसमें —", ["O जुड़ता है", "O हटता है", "सूर्य प्रकाश मिलता है", "जंग लगता है"], "b", "ऑक्सीजन का हटना या H का जुड़ना।"],
+      ["अवक्षेप क्या है?", ["विलेय ठोस", "अविलेय ठोस", "गैस", "द्रव"], "b", "विलयन में न घुलने वाला पदार्थ।"],
+      ["Zn + H₂SO₄ → ZnSO₄ + H₂ में कौन-सी गैस निकलती है?", ["O₂", "CO₂", "H₂", "N₂"], "c", "हाइड्रोजन गैस।"],
+      ["संतुलित समीकरण में किसका पालन होता है?", ["ऊर्जा संरक्षण", "द्रव्यमान संरक्षण", "आवेश संरक्षण", "संवेग संरक्षण"], "b", "परमाणु संख्या समान रहती है।"],
+      ["चाँदी पर काली परत किसके कारण बनती है?", ["Ag₂O", "Ag₂S", "AgCl", "AgNO₃"], "b", "सिल्वर सल्फाइड।"],
+      ["ताँबे पर हरी परत किसके कारण बनती है?", ["क्षारकीय कॉपर कार्बोनेट", "कॉपर सल्फेट", "कॉपर क्लोराइड", "कॉपर नाइट्रेट"], "a", "नमी व CO₂ से।"],
+      ["फोटोग्राफी में प्रयुक्त लवण है —", ["AgBr", "NaCl", "CaCO₃", "KNO₃"], "a", "सिल्वर ब्रोमाइड।"],
+      ["किस अभिक्रिया में दो यौगिकों के आयनों का आदान-प्रदान होता है?", ["संयोजन", "विस्थापन", "द्विविस्थापन", "दहन"], "c", "Double displacement।"],
+      ["मैग्नीशियम रिबन जलने पर किस रंग की लौ देता है?", ["पीली", "चमकदार सफ़ेद", "हरी", "नीली"], "b", "तेज़ सफ़ेद प्रकाश।"],
+      ["उदासीनीकरण अभिक्रिया में क्या बनता है?", ["लवण व जल", "केवल गैस", "केवल धातु", "अम्ल व धातु"], "a", "अम्ल + क्षार → लवण + जल।"]
+    ];
+
+    const shortData = [
+      ["1. वायु में जलाने से पहले मैग्नीशियम रिबन को साफ क्यों किया जाता है?", "सतह पर जमी मैग्नीशियम ऑक्साइड की परत हटाने के लिए ताकि दहन बाधित न हो।"],
+      ["2. संतुलित रासायनिक समीकरण क्या है? महत्व लिखिए।", "जिसमें दोनों ओर प्रत्येक तत्व के परमाणुओं की संख्या समान हो; यह द्रव्यमान संरक्षण नियम की पुष्टि करता है।"],
+      ["3. श्वसन को ऊष्माक्षेपी अभिक्रिया क्यों कहते हैं?", "ग्लूकोज के विघटन से ऊर्जा/ऊष्मा मुक्त होती है।"],
+      ["4. वियोजन अभिक्रिया को संयोजन के विपरीत क्यों कहा जाता है?", "वियोजन में एक यौगिक टूटकर सरल पदार्थ देता है, जबकि संयोजन में सरल पदार्थ जुड़कर एक यौगिक बनाते हैं।"],
+      ["5. ऊष्मा, प्रकाश व विद्युत द्वारा वियोजन का एक-एक उदाहरण दें।", "तापीय: CaCO₃ → CaO + CO₂; प्रकाशीय: 2AgCl → 2Ag + Cl₂; विद्युत: 2H₂O → 2H₂ + O₂।"],
+      ["6. विस्थापन व द्विविस्थापन में मुख्य अंतर क्या है?", "विस्थापन में एक तत्व दूसरे को हटाता है; द्विविस्थापन में दो यौगिकों के आयनों का विनिमय होता है।"],
+      ["7. अवक्षेपण अभिक्रिया किसे कहते हैं?", "जिसमें अविलेय ठोस (अवक्षेप) बनता है, जैसे BaSO₄↓।"],
+      ["8. उपचयन व अपचयन को परिभाषित कीजिए।", "O जुड़ना/H हटना उपचयन है; O हटना/H जुड़ना अपचयन है।"],
+      ["9. संक्षारण क्या है? लोहे को बचाने के दो उपाय लिखें।", "वायु-नमी से धातु का क्षय; उपाय: पेंट करना, ग्रीस/तेल लगाना या गैल्वेनाइजेशन।"],
+      ["10. विकृतगंधिता क्या है? रोकने के दो तरीके लिखें।", "तेल/वसा के उपचयन से दुर्गंध व स्वाद बदलना; उपाय: नाइट्रोजन भरना, वायुरोधी डिब्बे।"],
+      ["11. लोहे की कील को कॉपर सल्फेट में डालने पर रंग क्यों बदलता है?", "Fe, Cu से अधिक क्रियाशील है और Cu को विस्थापित कर FeSO₄ बनाता है।"],
+      ["12. कंकाली रासायनिक समीकरण क्या है?", "असंतुलित रासायनिक समीकरण को कंकाली समीकरण कहते हैं।"],
+      ["13. ऊष्माशोषी अभिक्रिया का उदाहरण लिखें।", "N₂ + O₂ + ऊष्मा → 2NO या प्रकाश संश्लेषण।"],
+      ["14. रेडॉक्स अभिक्रिया से आप क्या समझते हैं?", "जिसमें ऑक्सीकरण व अपचयन साथ-साथ हों, जैसे ZnO + C → Zn + CO।"],
+      ["15. भौतिक व रासायनिक परिवर्तन में एक अंतर लिखें।", "भौतिक में नया पदार्थ नहीं बनता; रासायनिक में नया पदार्थ बनता है।"]
+    ];
+
+    const longData = [
+      ["1. रासायनिक समीकरणों को संतुलित करने की हिट-एंड-ट्रायल विधि चरणबद्ध समझाइए।", "चरण 1: अभिकारक व उत्पाद के सूत्र लिखकर बॉक्स बनाएँ। चरण 2: सबसे अधिक परमाणु वाले यौगिक (जैसे Fe₃O₄) से शुरू करें। चरण 3: क्रमशः O, H व अन्य तत्वों के गुणांक समायोजित करें। चरण 4: दोनों ओर परमाणुओं की जाँच करें व भौतिक अवस्था (s, l, g, aq) लिखें। उदाहरण: 3Fe + 4H₂O → Fe₃O₄ + 4H₂।"],
+      ["2. रासायनिक अभिक्रियाओं के प्रमुख प्रकारों का उदाहरण सहित वर्णन कीजिए।", "संयोजन (C + O₂ → CO₂), वियोजन (CaCO₃ → CaO + CO₂), विस्थापन (Fe + CuSO₄ → FeSO₄ + Cu), द्विविस्थापन (Na₂SO₄ + BaCl₂ → BaSO₄↓ + 2NaCl), ऊष्माक्षेपी व ऊष्माशोषी अभिक्रियाओं की परिभाषा व संतुलित समीकरण लिखें।"],
+      ["3. उपचयन, अपचयन एवं रेडॉक्स अभिक्रिया को उदाहरण सहित समझाइए।", "CuO + H₂ → Cu + H₂O में CuO से ऑक्सीजन हटता है (अपचयन) और H₂ में ऑक्सीजन जुड़ता है (उपचयन)। दोनों प्रक्रियाएँ एक साथ होने के कारण यह रेडॉक्स अभिक्रिया है।"],
+      ["4. संक्षारण क्या है? दैनिक जीवन में इसके प्रभाव व रोकथाम के उपाय लिखिए।", "संक्षारण धातुओं का वायु, नमी या अम्ल से क्षय है। प्रभाव: पुल, वाहन, लोहे के ढाँचे कमजोर होते हैं। रोकथाम: पेंट, तेल/ग्रीस, यशदलेपन (गैल्वेनाइजेशन), मिश्रधातु बनाना।"],
+      ["5. विकृतगंधिता क्या है? खाद्य पदार्थों को इससे बचाने की विधियों का वर्णन कीजिए।", "वसा/तेल के ऑक्सीकरण से खट्टा स्वाद व दुर्गंध उत्पन्न होना विकृतगंधिता है। विधियाँ: प्रतिऑक्सीकारक मिलाना, वायुरोधी पात्र, प्रशीतन (फ्रिज), पैकेटों में नाइट्रोजन गैस भरना।"]
+    ];
+
+    const mcqList = document.getElementById("mcq-list");
+    mcqData.forEach((item, idx) => {
+      const qNum = idx + 1;
+      const opts = ["a", "b", "c", "d"].map((key, i) =>
+        `<label><input type="radio" name="mcq${idx}" value="${key}"> (${key.toUpperCase()}) ${item[1][i]}</label>`
+      ).join("");
+      mcqList.innerHTML += `
+        <div class="mcq-item">
+          <p><strong>प्र.${qNum}. ${item[0]}</strong></p>
+          ${opts}
+          <div id="fb${idx}" class="mcq-feedback"></div>
+        </div>`;
+    });
+
+    function evaluateMCQs() {
+      let score = 0;
+      mcqData.forEach((item, idx) => {
+        const chosen = document.querySelector(`input[name="mcq${idx}"]:checked`);
+        const fb = document.getElementById(`fb${idx}`);
+        if (chosen && chosen.value === item[2]) {
+          score++;
+          fb.style.color = "#15803d";
+          fb.textContent = `सही! (${item[2].toUpperCase()}) — ${item[3]}`;
+        } else {
+          fb.style.color = "#b91c1c";
+          fb.textContent = `गलत/अनुत्तरित। सही उत्तर: (${item[2].toUpperCase()}) — ${item[3]}`;
+        }
+      });
+      document.getElementById("mcq-summary").textContent = `आपका स्कोर: ${score} / 30`;
+    }
+
+    function resetMCQs() {
+      mcqData.forEach((_, idx) => {
+        document.querySelectorAll(`input[name="mcq${idx}"]`).forEach(el => {
+          el.checked = false;
+        });
+        document.getElementById(`fb${idx}`).textContent = "";
+      });
+      document.getElementById("mcq-summary").textContent = "स्कोर: अभी जाँचा नहीं गया (0 / 30)";
+    }
+
+    const shortList = document.getElementById("short-list");
+    shortData.forEach(([q, a]) => {
+      shortList.innerHTML += `
+        <div class="qa-box">
+          <p><strong>${q}</strong></p>
+          <details><summary>उत्तर देखें</summary><p>${a}</p></details>
+        </div>`;
+    });
+
+    const longList = document.getElementById("long-list");
+    longData.forEach(([q, a]) => {
+      longList.innerHTML += `
+        <div class="long-box">
+          <p><strong>${q}</strong></p>
+          <details><summary>विस्तृत उत्तर देखें</summary><p>${a}</p></details>
+        </div>`;
+    });
+  </script>
+</body>
+</html>

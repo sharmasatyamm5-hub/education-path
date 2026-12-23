@@ -1,0 +1,279 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Nirmala UI", "Segoe UI", Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.65;
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(135deg, #eef4ff 0%, #f5f7ff 50%, #eefaf6 100%);
+  color: #1e293b;
+}
+
+/* Header & Navigation */
+header {
+  background: linear-gradient(135deg, #0b4f8a, #1a73e8);
+  color: #ffffff;
+  padding: 24px 20px;
+  text-align: center;
+  box-shadow: 0 4px 14px rgba(11, 79, 138, 0.2);
+}
+
+header h1 {
+  margin: 0 0 6px 0;
+  font-size: 32px;
+  letter-spacing: 0.5px;
+}
+
+header p {
+  margin: 0 0 14px 0;
+  color: #dbeafe;
+  font-size: 15px;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+nav a {
+  color: #ffffff;
+  text-decoration: none;
+  padding: 7px 16px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.16);
+  font-weight: 600;
+  font-size: 14px;
+  transition: background 0.2s ease;
+}
+
+nav a:hover {
+  background: rgba(255, 255, 255, 0.32);
+}
+
+/* Main Container */
+.page-container {
+  max-width: 1060px;
+  margin: 26px auto;
+  padding: 0 18px;
+}
+
+/* Welcome & Teachers Showcase */
+.welcome-wrapper {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  gap: 22px;
+  align-items: center;
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 26px 28px;
+  box-shadow: 0 8px 24px rgba(26, 115, 232, 0.12);
+  border-left: 6px solid #1a73e8;
+  margin-bottom: 26px;
+}
+
+.welcome-text h2 {
+  margin: 0 0 10px 0;
+  color: #0b4f8a;
+  font-size: 25px;
+}
+
+.welcome-text p {
+  margin: 0 0 12px 0;
+  color: #475569;
+}
+
+.teachers-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 14px;
+}
+
+.teacher-card {
+  background: linear-gradient(135deg, #f0f7ff, #eef2ff);
+  border: 2px solid #bfdbfe;
+  border-radius: 14px;
+  padding: 12px;
+  text-align: center;
+}
+
+.teacher-card img {
+  width: 100%;
+  height: 165px;
+  object-fit: cover;
+  border-radius: 10px;
+  border: 3px solid #1a73e8;
+}
+
+.teacher-card h3 {
+  margin: 10px 0 4px 0;
+  font-size: 16px;
+  color: #0b4f8a;
+}
+
+.teacher-card span {
+  display: inline-block;
+  background: #1a73e8;
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 3px 10px;
+  border-radius: 12px;
+}
+
+@media (max-width: 768px) {
+  .welcome-wrapper {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Hero Box */
+.hero-box {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 26px 28px;
+  box-shadow: 0 8px 24px rgba(26, 115, 232, 0.1);
+  border-left: 6px solid #1a73e8;
+  margin-bottom: 24px;
+}
+
+.hero-box h2 {
+  margin: 0 0 8px 0;
+  color: #0b4f8a;
+  font-size: 24px;
+}
+
+.hero-box p {
+  margin: 0;
+  color: #475569;
+}
+
+/* Class & Subject Grid */
+.box-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 20px;
+  margin-bottom: 26px;
+}
+
+.edu-box {
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 22px 20px;
+  box-shadow: 0 6px 18px rgba(15, 23, 42, 0.08);
+  border-top: 5px solid #1a73e8;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.edu-box:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 26px rgba(26, 115, 232, 0.18);
+}
+
+.edu-box.c9 { border-top-color: #0ea5e9; }
+.edu-box.c10 { border-top-color: #2563eb; }
+.edu-box.c11 { border-top-color: #7c3aed; }
+.edu-box.c12 { border-top-color: #059669; }
+
+.tag-pill {
+  display: inline-block;
+  width: fit-content;
+  background: #eff6ff;
+  color: #1d4ed8;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 3px 10px;
+  border-radius: 12px;
+  margin-bottom: 10px;
+}
+
+.edu-box h3 {
+  margin: 0 0 8px 0;
+  font-size: 21px;
+  color: #0f172a;
+}
+
+.edu-box p {
+  margin: 0 0 16px 0;
+  font-size: 14px;
+  color: #475569;
+}
+
+.box-btn {
+  display: inline-block;
+  text-align: center;
+  background: linear-gradient(135deg, #1a73e8, #2563eb);
+  color: #ffffff;
+  text-decoration: none;
+  padding: 10px 14px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.box-btn:hover {
+  background: linear-gradient(135deg, #1558b0, #1d4ed8);
+}
+
+/* Chapter Cards */
+.chapter-card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 16px 20px;
+  margin-bottom: 14px;
+  border-left: 5px solid #1a73e8;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.06);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.chapter-card h4 {
+  margin: 0 0 4px 0;
+  font-size: 17px;
+  color: #0f172a;
+}
+
+.chapter-card span {
+  font-size: 13px;
+  color: #64748b;
+}
+
+/* Back Button */
+.back-bar {
+  margin-bottom: 18px;
+}
+
+.back-btn {
+  display: inline-block;
+  background: #0b4f8a;
+  color: #ffffff;
+  padding: 9px 18px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.back-btn:hover {
+  background: #1a73e8;
+}
+
+/* Footer */
+footer {
+  background: #0b4f8a;
+  color: #ffffff;
+  text-align: center;
+  padding: 16px 20px;
+  margin-top: 36px;
+  font-size: 14px;
+}

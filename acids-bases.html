@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>अध्याय 2: अम्ल, क्षारक एवं लवण - संपूर्ण नोट्स व प्रश्न बैंक | Education Path</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body.notes-page {
+      font-family: "Nirmala UI", "Mangal", Arial, sans-serif;
+      background: linear-gradient(135deg, #eef4ff 0%, #f8f0ff 50%, #eefcf7 100%);
+      color: #1e293b;
+      margin: 0;
+      padding: 0;
+      line-height: 1.75;
+    }
+    .notes-page header {
+      background: linear-gradient(135deg, #0b4f8a, #1976d2);
+      color: #ffffff;
+      padding: 20px;
+      text-align: center;
+    }
+    .notes-page header h1 {
+      margin: 0 0 6px 0;
+      font-size: 30px;
+    }
+    .notes-page header p {
+      margin: 0 0 12px 0;
+      color: #e3f2fd;
+    }
+    .notes-page nav a {
+      color: #ffffff;
+      text-decoration: none;
+      padding: 6px 14px;
+      border-radius: 6px;
+      background: rgba(255, 255, 255, 0.16);
+      font-weight: 600;
+      margin: 0 4px;
+      display: inline-block;
+    }
+    .notes-container {
+      max-width: 980px;
+      margin: 24px auto;
+      padding: 30px;
+      background: #ffffff;
+      border-radius: 16px;
+      box-shadow: 0 10px 30px rgba(26, 115, 232, 0.14);
+      border-top: 6px solid #1a73e8;
+    }
+    .chapter-banner {
+      background: linear-gradient(135deg, #1a73e8, #6c5ce7);
+      color: #ffffff;
+      padding: 22px 25px;
+      border-radius: 12px;
+      margin-bottom: 20px;
+    }
+    .chapter-banner h2 {
+      margin: 0 0 10px 0;
+      font-size: 26px;
+      color: #ffffff;
+    }
+    .badge-row span {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.22);
+      padding: 4px 12px;
+      border-radius: 20px;
+      font-size: 13px;
+      margin-right: 8px;
+      margin-top: 4px;
+    }
+    .toc-box {
+      background: linear-gradient(to right, #eff6ff, #f5f3ff);
+      border: 1px solid #c7d2fe;
+      border-left: 5px solid #4f46e5;
+      padding: 16px 22px;
+      border-radius: 10px;
+      margin: 16px 0;
+    }
+    .toc-box a {
+      color: #3730a3;
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .section-heading {
+      background: linear-gradient(to right, #1a73e8, #00b4d8);
+      color: #ffffff;
+      padding: 11px 16px;
+      border-radius: 8px;
+      margin-top: 26px;
+      font-size: 21px;
+    }
+    .sub-heading {
+      color: #1e40af;
+      border-bottom: 2px dashed #93c5fd;
+      padding-bottom: 4px;
+      margin-top: 22px;
+      font-size: 18px;
+    }
+    .equation-box {
+      background: #ecfdf5;
+      border: 1px solid #a7f3d0;
+      border-left: 5px solid #10b981;
+      color: #065f46;
+      padding: 12px 16px;
+      border-radius: 8px;
+      margin: 12px 0;
+      font-family: Consolas, monospace;
+      font-size: 15px;
+      font-weight: 700;
+    }
+    .tip-box {
+      background: #fffbeb;
+      border: 1px solid #fde68a;
+      border-left: 5px solid #f59e0b;
+      color: #92400e;
+      padding: 14px 18px;
+      border-radius: 8px;
+      margin: 14px 0;
+    }
+    table.notes-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 14px 0;
+    }
+    table.notes-table th {
+      background: linear-gradient(to right, #2563eb, #7c3aed);
+      color: #ffffff;
+      padding: 12px;
+      text-align: left;
+    }
+    table.notes-table td {
+      border: 1px solid #e2e8f0;
+      padding: 11px;
+    }
+    table.notes-table tr:nth-child(even) {
+      background: #f8fafc;
+    }
+    .mcq-item {
+      background: #f8faff;
+      border: 1px solid #dbeafe;
+      border-left: 5px solid #3b82f6;
+      padding: 14px 18px;
+      border-radius: 10px;
+      margin: 12px 0;
+    }
+    .mcq-item label {
+      display: block;
+      padding: 7px 12px;
+      margin: 6px 0;
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    .mcq-feedback {
+      margin-top: 8px;
+      font-weight: 700;
+      font-size: 14px;
+    }
+    .qa-box {
+      background: #fdf4ff;
+      border: 1px solid #f5d0fe;
+      border-left: 5px solid #c026d3;
+      padding: 14px 18px;
+      border-radius: 10px;
+      margin: 12px 0;
+    }
+    .long-box {
+      background: #fff7ed;
+      border: 1px solid #fed7aa;
+      border-left: 5px solid #ea580c;
+      padding: 14px 18px;
+      border-radius: 10px;
+      margin: 12px 0;
+    }
+    details summary {
+      cursor: pointer;
+      font-weight: 700;
+      color: #6d28d9;
+      margin-top: 6px;
+    }
+    .quiz-btn {
+      background: linear-gradient(to right, #16a34a, #059669);
+      color: #ffffff;
+      border: none;
+      padding: 12px 22px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 15px;
+      font-weight: 700;
+      margin-right: 10px;
+      margin-top: 10px;
+    }
+    .reset-btn {
+      background: linear-gradient(to right, #ef4444, #dc2626);
+    }
+    .quiz-summary {
+      background: linear-gradient(to right, #dbeafe, #e0e7ff);
+      border: 2px solid #6366f1;
+      color: #1e1b4b;
+      padding: 15px 20px;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 17px;
+      margin-top: 14px;
+    }
+    .back-btn {
+      display: inline-block;
+      background: #1a73e8;
+      color: #ffffff;
+      padding: 10px 18px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 700;
+    }
+    .notes-page footer {
+      background: #0b4f8a;
+      color: #ffffff;
+      text-align: center;
+      padding: 16px 20px;
+      margin-top: 32px;
+    }
+  </style>
+</head>
+<body class="notes-page">
+
+  <header>
+    <h1>Education Path</h1>
+    <p>यूपी बोर्ड कक्षा 9 से 12 निःशुल्क अध्ययन सामग्री</p>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="class10.html">Class 10</a>
+      <a href="science10.html">Class 10 Science</a>
+    </nav>
+  </header>
+
+  <main class="notes-container">
+    <div class="chapter-banner">
+      <h2>अध्याय 2: अम्ल, क्षारक एवं लवण (Acids, Bases and Salts)</h2>
+      <div class="badge-row">
+        <span>कक्षा 10 विज्ञान</span>
+        <span>यूपी बोर्ड हिंदी माध्यम</span>
+        <span>Full Detailed Notes</span>
+        <span>30 MCQ + 20 प्रश्न-उत्तर</span>
+      </div>
+    </div>
+
+    <div class="toc-box">
+      <strong>विषय-सूची (त्वरित नेविगेशन):</strong>
+      <ul>
+        <li><a href="#notes">1. संपूर्ण विस्तृत अध्याय नोट्स (सभी टॉपिक)</a></li>
+        <li><a href="#mcq-section">2. 30 बहुविकल्पीय प्रश्न (MCQ) — इंटरैक्टिव टेस्ट</a></li>
+        <li><a href="#short-section">3. 15 लघु उत्तरीय प्रश्न (उत्तर सहित)</a></li>
+        <li><a href="#long-section">4. 5 दीर्घ उत्तरीय प्रश्न (उत्तर सहित)</a></li>
+      </ul>
+    </div>
+
+    <section id="notes">
+      <h3 class="section-heading">1. संपूर्ण विस्तृत अध्याय नोट्स</h3>
+
+      <h4 class="sub-heading">(क) अम्ल (Acids) एवं क्षारक (Bases) — परिभाषा व गुण</h4>
+      <ul>
+        <li><strong>अम्ल (Acids):</strong> वे पदार्थ जो स्वाद में <strong>खट्टे</strong> होते हैं, <strong>नीले लिटमस पत्र को लाल</strong> कर देते हैं तथा जलीय विलयन में <strong>H⁺ (या H₃O⁺ हाइड्रोनियम) आयन</strong> देते हैं।<br>
+        <em>उदाहरण:</em> हाइड्रोक्लोरिक अम्ल (HCl), सल्फ्यूरिक अम्ल (H₂SO₄), नाइट्रिक अम्ल (HNO₃), ऐसीटिक अम्ल (CH₃COOH), सिट्रिक अम्ल (नींबू में), लैक्टिक अम्ल (दही में)।</li>
+        <li><strong>क्षारक (Bases):</strong> वे पदार्थ जो स्वाद में <strong>कड़वे (कसैले)</strong> होते हैं, स्पर्श करने पर साबुन जैसे चिकने लगते हैं, <strong>लाल लिटमस पत्र को नीला</strong> कर देते हैं तथा जलीय विलयन में <strong>OH⁻ (हाइड्रॉक्साइड) आयन</strong> देते हैं।</li>
+        <li><strong>क्षार (Alkali):</strong> जल में घुलनशील क्षारकों को <strong>क्षार (Alkali)</strong> कहते हैं। <em>उदाहरण:</em> NaOH, KOH, Ca(OH)₂, NH₄OH। (सभी क्षार क्षारक होते हैं, किंतु सभी क्षारक क्षार नहीं होते।)</li>
+      </ul>
+
+      <h4 class="sub-heading">(ख) सूचक (Indicators) — प्राकृतिक, संश्लेषित एवं गंधीय</h4>
+      <p>सूचक वे पदार्थ हैं जो किसी विलयन में अम्ल या क्षारक की उपस्थिति को अपने <strong>रंग या गंध में परिवर्तन</strong> द्वारा दर्शाते हैं:</p>
+      <table class="notes-table">
+        <thead>
+          <tr><th>सूचक का नाम</th><th>प्रकार</th><th>अम्लीय माध्यम में रंग/गंध</th><th>क्षारीय माध्यम में रंग/गंध</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>लिटमस विलयन (लाइकेन से प्राप्त)</td><td>प्राकृतिक</td><td>लाल (Red)</td><td>नीला (Blue)</td></tr>
+          <tr><td>हल्दी (Turmeric)</td><td>प्राकृतिक</td><td>पीला (कोई बदलाव नहीं)</td><td>लाल-भूरा (Reddish-Brown)</td></tr>
+          <tr><td>लाल पत्तागोभी का रस</td><td>प्राकृतिक</td><td>लाल / गुलाबी</td><td>हरा</td></tr>
+          <tr><td>मेथिल ऑरेंज (Methyl Orange)</td><td>संश्लेषित</td><td>लाल / गुलाबी</td><td>पीला</td></tr>
+          <tr><td>फीनॉल्फथैलीन (Phenolphthalein)</td><td>संश्लेषित</td><td>रंगहीन (Colourless)</td><td>गुलाबी (Pink)</td></tr>
+          <tr><td>प्याज का रस / लौंग का तेल / वैनिला</td><td>गंधीय (Olfactory)</td><td>गंध बनी रहती है</td><td>गंध समाप्त हो जाती है</td></tr>
+        </tbody>
+      </table>
+
+      <h4 class="sub-heading">(ग) अम्ल व क्षारक के प्रमुख रासायनिक गुणधर्म</h4>
+      <p><strong>1. धातु के साथ अभिक्रिया:</strong> अम्ल सक्रिय धातु से क्रिया करके लवण और <strong>हाइड्रोजन गैस (H₂)</strong> बनाते हैं (जो जलती हुई मोमबत्ती पास लाने पर <strong>'पॉप' (फट-फट) ध्वनि</strong> के साथ जलती है)।</p>
+      <div class="equation-box">
+        अम्ल + धातु → लवण + हाइड्रोजन गैस<br>
+        Zn(s) + H₂SO₄(aq) → ZnSO₄(aq) + H₂(g)↑<br>
+        क्षार के साथ: 2NaOH(aq) + Zn(s) → Na₂ZnO₂ (सोडियम जिंकेट) + H₂(g)↑
+      </div>
+
+      <p><strong>2. धातु कार्बोनेट व धातु हाइड्रोजनकार्बोनेट के साथ अम्ल की अभिक्रिया:</strong> लवण, जल तथा <strong>कार्बन डाइऑक्साइड (CO₂) गैस</strong> बनती है। CO₂ को चूने के पानी Ca(OH)₂ में प्रवाहित करने पर अविलेय CaCO₃ बनने के कारण विलयन <strong>दूधिया</strong> हो जाता है।</p>
+      <div class="equation-box">
+        Na₂CO₃(s) + 2HCl(aq) → 2NaCl(aq) + H₂O(l) + CO₂(g)↑<br>
+        NaHCO₃(s) + HCl(aq) → NaCl(aq) + H₂O(l) + CO₂(g)↑<br>
+        चूने के पानी का परीक्षण: Ca(OH)₂(aq) + CO₂(g) → CaCO₃(s)↓ (सफेद अवक्षेप) + H₂O(l)<br>
+        अधिक CO₂ प्रवाहित करने पर: CaCO₃(s) + H₂O(l) + CO₂(g) → Ca(HCO₃)₂(aq) (जल में विलेय, दूधियापन गायब)
+      </div>
+
+      <p><strong>3. उदासीनीकरण अभिक्रिया (Neutralisation Reaction):</strong> अम्ल और क्षारक परस्पर अभिक्रिया करके एक-दूसरे के प्रभाव को समाप्त करते हैं तथा <strong>लवण एवं जल</strong> बनाते हैं।</p>
+      <div class="equation-box">
+        अम्ल + क्षारक → लवण + जल<br>
+        HCl(aq) + NaOH(aq) → NaCl(aq) + H₂O(l)
+      </div>
+
+      <p><strong>4. धात्विक ऑक्साइड (क्षारीय प्रकृति) व अधात्विक ऑक्साइड (अम्लीय प्रकृति) से अभिक्रिया:</strong></p>
+      <div class="equation-box">
+        धात्विक ऑक्साइड + अम्ल → लवण + जल : CuO(s) + 2HCl(aq) → CuCl₂(aq) (नीला-हरा) + H₂O(l)<br>
+        अधात्विक ऑक्साइड + क्षारक → लवण + जल : Ca(OH)₂(aq) + CO₂(g) → CaCO₃(s) + H₂O(l)
+      </div>
+
+      <div class="tip-box">
+        <strong>परीक्षा टिप (तनुकरण / Dilution):</strong> सांद्र अम्ल में कभी भी सीधे जल नहीं मिलाना चाहिए क्योंकि यह अत्यधिक <strong>ऊष्माक्षेपी</strong> प्रक्रिया है जिससे मिश्रण छलक कर बाहर आ सकता है। सदैव <strong>जल में धीरे-धीरे अम्ल</strong> को लगातार हिलाते हुए मिलाना चाहिए।
+      </div>
+
+      <h4 class="sub-heading">(घ) pH स्केल एवं दैनिक जीवन में pH का महत्व</h4>
+      <p>किसी विलयन में उपस्थित <strong>हाइड्रोजन आयन (H⁺) की सांद्रता</strong> ज्ञात करने के लिए सोरेन्सन (Sorensen) ने <strong>pH स्केल (0 से 14)</strong> विकसित किया ('p' = पुसांस/Potenz अर्थात् शक्ति):</p>
+      <ul>
+        <li><strong>pH = 7:</strong> उदासीन विलयन (जैसे शुद्ध जल, NaCl विलयन)।</li>
+        <li><strong>pH &lt; 7 (0 से 6.9):</strong> अम्लीय विलयन (pH जितना कम, अम्ल उतना प्रबल; जैसे जठर रस ≈ 1.2, नींबू रस ≈ 2.2)।</li>
+        <li><strong>pH &gt; 7 (7.1 से 14):</strong> क्षारीय विलयन (pH जितना अधिक, क्षारक उतना प्रबल; जैसे रक्त ≈ 7.4, मिल्क ऑफ मैग्नीशिया ≈ 10, NaOH ≈ 14)।</li>
+      </ul>
+      <p><strong>दैनिक जीवन में pH के 5 प्रमुख उपयोग:</strong></p>
+      <ol>
+        <li><strong>पौधे व जंतु:</strong> हमारा शरीर <strong>7.0 से 7.8 pH</strong> के बीच कार्य करता है। वर्षा के जल का pH <strong>5.6 से कम</strong> होने पर उसे <strong>अम्लीय वर्षा (Acid Rain)</strong> कहते हैं, जो नदियों के जलीय जीवों के लिए हानिकारक है।</li>
+        <li><strong>मिट्टी का pH:</strong> अधिक अम्लीय मिट्टी को ठीक करने के लिए किसान उसमें बिना बुझा चूना (CaO), बुझा चूना Ca(OH)₂ या चाक (CaCO₃) मिलाते हैं।</li>
+        <li><strong>पाचन तंत्र में pH:</strong> हमारा उदर (आमाशय) भोजन पचाने के लिए <strong>HCl</strong> उत्पन्न करता है। अपच (Acidity) होने पर अत्यधिक अम्ल बनता है जिससे दर्द व जलन होती है; इसे शांत करने के लिए दुर्बल क्षारक <strong>ऐन्टैसिड (Antacid)</strong> जैसे <strong>मिल्क ऑफ मैग्नीशिया [Mg(OH)₂]</strong> या बेकिंग सोडा लेते हैं।</li>
+        <li><strong>दंत क्षय (Tooth Decay):</strong> मुँह का pH <strong>5.5 से कम</strong> होने पर दाँतों का कठोर इनेमल (कैल्शियम हाइड्रॉक्सीऐपेटाइट) संक्षारित होने लगता है। क्षारीय टूथपेस्ट अतिरिक्त अम्ल को उदासीन करता है।</li>
+        <li><strong>पशुओं व पौधों द्वारा आत्मरक्षा:</strong> मधुमक्खी का डंक या नेटल (बिच्छू बूटी) के डंक वाले बाल त्वचा में <strong>मेथैनॉइक अम्ल (फॉर्मिक अम्ल)</strong> छोड़ते हैं; डंक वाले स्थान पर <strong>बेकिंग सोडा</strong> या <strong>डॉक पौधे</strong> की पत्ती रगड़ने से आराम मिलता है।</li>
+      </ol>
+
+      <h4 class="sub-heading">(ङ) लवण परिवार एवं 5 महत्वपूर्ण रासायनिक यौगिक (निर्माण, सूत्र व उपयोग)</h4>
+      <p><strong>लवणों का pH:</strong> प्रबल अम्ल + प्रबल क्षारक → उदासीन लवण (pH = 7, जैसे NaCl); प्रबल अम्ल + दुर्बल क्षारक → अम्लीय लवण (pH &lt; 7, जैसे NH₄Cl); दुर्बल अम्ल + प्रबल क्षारक → क्षारीय लवण (pH &gt; 7, जैसे Na₂CO₃)।</p>
+
+      <table class="notes-table">
+        <thead>
+          <tr><th>यौगिक का नाम व सूत्र</th><th>निर्माण विधि व रासायनिक समीकरण</th><th>प्रमुख उपयोग</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>1. सोडियम हाइड्रॉक्साइड</strong><br>(कास्टिक सोडा)<br>सूत्र: <strong>NaOH</strong></td>
+            <td><strong>क्लोर-क्षार प्रक्रिया:</strong> सोडियम क्लोराइड के जलीय विलयन (ब्राइन) में विद्युत धारा प्रवाहित करने पर ऐनोड पर Cl₂, कैथोड पर H₂ तथा कैथोड के पास NaOH बनता है।<br><code>2NaCl(aq) + 2H₂O(l) → 2NaOH(aq) + Cl₂(g) + H₂(g)</code></td>
+            <td>साबुन व अपमार्जक बनाने में, कागज निर्माण में, कृत्रिम फाइबर तथा धातुओं से ग्रीस हटाने में।</td>
+          </tr>
+          <tr>
+            <td><strong>2. विरंजक चूर्ण</strong><br>(Bleaching Powder)<br>सूत्र: <strong>CaOCl₂</strong><br>(कैल्शियम ऑक्सीक्लोराइड)</td>
+            <td>शुष्क बुझे हुए चूने Ca(OH)₂ पर क्लोरीन गैस (Cl₂) की क्रिया से:<br><code>Ca(OH)₂ + Cl₂ → CaOCl₂ + H₂O</code></td>
+            <td>वस्त्र व कागज उद्योग में विरंजन (रंग उड़ाने) के लिए, पीने के जल को जीवाणुमुक्त करने में, ऑक्सीकारक के रूप में।</td>
+          </tr>
+          <tr>
+            <td><strong>3. बेकिंग सोडा</strong><br>(खाने का सोडा)<br>सूत्र: <strong>NaHCO₃</strong><br>(सोडियम हाइड्रोजनकार्बोनेट)</td>
+            <td>कच्चे पदार्थ के रूप में NaCl, H₂O, CO₂ व NH₃ की क्रिया से:<br><code>NaCl + H₂O + CO₂ + NH₃ → NH₄Cl + NaHCO₃</code><br>गर्म करने पर: <code>2NaHCO₃ → Na₂CO₃ + H₂O + CO₂↑</code></td>
+            <td>बेकिंग पाउडर (NaHCO₃ + टार्टरिक अम्ल) बनाकर केक/ब्रेड को स्पंजी बनाने में, ऐन्टैसिड के रूप में, सोडा-अम्ल अग्निशामक में।</td>
+          </tr>
+          <tr>
+            <td><strong>4. धोने का सोडा</strong><br>(Washing Soda)<br>सूत्र: <strong>Na₂CO₃·10H₂O</strong><br>(सोडियम कार्बोनेट डेकाहाइड्रेट)</td>
+            <td>बेकिंग सोडा को गर्म कर सोडियम कार्बोनेट प्राप्त किया जाता है, फिर उसके पुनः क्रिस्टलीकरण से धोने का सोडा बनता है:<br><code>Na₂CO₃ + 10H₂O → Na₂CO₃·10H₂O</code></td>
+            <td>काँच, साबुन एवं कागज उद्योग में, बोरेक्स बनाने में, घरों में साफ-सफाई व जल की स्थायी कठोरता हटाने में।</td>
+          </tr>
+          <tr>
+            <td><strong>5. प्लास्टर ऑफ पेरिस (POP)</strong><br>सूत्र: <strong>CaSO₄·½H₂O</strong><br>(कैल्शियम सल्फेट अर्धहाइड्रेट)</td>
+            <td>जिप्सम (CaSO₄·2H₂O) को <strong>373 K (100°C)</strong> पर सावधानीपूर्वक गर्म करने पर जल के अणु त्यागकर POP बनता है:<br><code>CaSO₄·2H₂O (373 K) → CaSO₄·½H₂O + 1½H₂O</code><br>जल मिलाने पर पुनः कठोर जिप्सम बनता है:<br><code>CaSO₄·½H₂O + 1½H₂O → CaSO₄·2H₂O</code></td>
+            <td>टूटी हुई हड्डियों को सही जगह स्थिर रखने के लिए प्लास्टर चढ़ाने में, खिलौने व मूर्तियाँ बनाने में, दीवारों की सतह चिकनी करने में।</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <p><strong>क्रिस्टलन का जल (Water of Crystallisation):</strong> लवण के एक सूत्र इकाई में जल के निश्चित अणुओं की संख्या को क्रिस्टलन का जल कहते हैं। <em>उदाहरण:</em> नीला थोथा (CuSO₄·5H₂O में 5 अणु; गर्म करने पर सफेद हो जाता है), धोने का सोडा (Na₂CO₃·10H₂O में 10 अणु), जिप्सम (CaSO₄·2H₂O में 2 अणु)।</p>
+    </section>
+
+    <section id="mcq-section">
+      <h3 class="section-heading">2. 30 बहुविकल्पीय प्रश्न (MCQ) — यूपी बोर्ड संभावित</h3>
+      <div id="mcq-list"></div>
+      <button class="quiz-btn" onclick="evaluateMCQs()">सभी 30 MCQ का स्कोर जाँचें</button>
+      <button class="quiz-btn reset-btn" onclick="resetMCQs()">रीसेट करें</button>
+      <div id="mcq-summary" class="quiz-summary">स्कोर: अभी जाँचा नहीं गया (0 / 30)</div>
+    </section>
+
+    <section id="short-section">
+      <h3 class="section-heading">3. 15 लघु उत्तरीय प्रश्न (उत्तर सहित)</h3>
+      <div id="short-list"></div>
+    </section>
+
+    <section id="long-section">
+      <h3 class="section-heading">4. 5 दीर्घ उत्तरीय प्रश्न (उत्तर सहित)</h3>
+      <div id="long-list"></div>
+    </section>
+
+    <div style="margin-top: 26px;">
+      <a class="back-btn" href="science10.html">← कक्षा 10 विज्ञान के अध्यायों पर वापस जाएँ</a>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Education Path. सर्वाधिकार सुरक्षित।</p>
+  </footer>
+
+  <script>
+    const mcqData = [
+      ["कोई विलयन लाल लिटमस को नीला कर देता है, इसका pH संभवतः क्या होगा?", ["1", "4", "5", "10"], "d", "क्षारीय विलयन लाल लिटमस को नीला करता है व उसका pH > 7 होता है।"],
+      ["शुद्ध जल का pH मान कितना होता है?", ["0", "1", "7", "14"], "c", "शुद्ध जल उदासीन होता है (pH = 7)।"],
+      ["विरंजक चूर्ण (Bleaching Powder) का रासायनिक सूत्र है —", ["Ca(OH)₂", "CaOCl₂", "CaCO₃", "CaSO₄"], "b", "कैल्शियम ऑक्सीक्लोराइड।"],
+      ["बेकिंग सोडा (खाने का सोडा) का रासायनिक नाम है —", ["सोडियम कार्बोनेट", "सोडियम हाइड्रोजनकार्बोनेट", "कैल्शियम कार्बोनेट", "सोडियम क्लोराइड"], "b", "NaHCO₃ को सोडियम बाइकार्बोनेट या हाइड्रोजनकार्बोनेट कहते हैं।"],
+      ["धोने के सोडे का रासायनिक सूत्र है —", ["Na₂CO₃·10H₂O", "NaHCO₃", "NaOH", "CaOCl₂"], "a", "सोडियम कार्बोनेट डेकाहाइड्रेट।"],
+      ["प्लास्टर ऑफ पेरिस (POP) का रासायनिक सूत्र है —", ["CaSO₄·2H₂O", "CaSO₄·½H₂O", "CuSO₄·5H₂O", "CaO"], "b", "कैल्शियम सल्फेट अर्धहाइड्रेट।"],
+      ["जिप्सम को किस ताप पर गर्म करने से प्लास्टर ऑफ पेरिस बनता है?", ["273 K", "373 K", "473 K", "100 K"], "b", "373 K (100°C) पर गर्म करने से 1½ जल के अणु निकल जाते हैं।"],
+      ["अपच (Acidity) का उपचार करने के लिए किस औषधि का उपयोग होता है?", ["ऐंटीबायोटिक", "ऐनालजेसिक", "ऐन्टैसिड (Antacid)", "ऐंटीसेप्टिक"], "c", "जैसे मिल्क ऑफ मैग्नीशिया Mg(OH)₂।"],
+      ["दाँतों का क्षय तब प्रारंभ होता है जब मुँह का pH मान हो जाता है —", ["7 से अधिक", "5.5 से कम", "8.0 के बराबर", "10 से अधिक"], "b", "pH < 5.5 होने पर इनेमल का क्षय होने लगता है।"],
+      ["नेटल (बिच्छू बूटी) या मधुमक्खी के डंक में कौन-सा अम्ल होता है?", ["ऐसीटिक अम्ल", "सिट्रिक अम्ल", "मेथैनॉइक अम्ल", "ऑक्सैलिक अम्ल"], "c", "मेथैनॉइक अम्ल (HCOOH) से जलन होती है।"],
+      ["दही में कौन-सा अम्ल पाया जाता है?", ["लैक्टिक अम्ल", "टार्टरिक अम्ल", "सिट्रिक अम्ल", "मेथैनॉइक अम्ल"], "a", "दूध से दही बनने पर लैक्टिक अम्ल बनता है।"],
+      ["इमली में कौन-सा अम्ल उपस्थित होता है?", ["ऐसीटिक अम्ल", "टार्टरिक अम्ल", "लैक्टिक अम्ल", "सिट्रिक अम्ल"], "b", "टार्टरिक अम्ल।"],
+      ["टमाटर में कौन-सा अम्ल पाया जाता है?", ["ऑक्सैलिक अम्ल", "सिट्रिक अम्ल", "फॉर्मिक अम्ल", "सल्फ्यूरिक अम्ल"], "a", "ऑक्सैलिक अम्ल।"],
+      ["अम्लीय वर्षा के जल का pH मान कितना होता है?", ["7.0", "5.6 से कम", "8.5 से अधिक", "6.8"], "b", "pH < 5.6 होने पर वर्षा अम्लीय कहलाती है।"],
+      ["फीनॉल्फथैलीन सूचक क्षारीय विलयन में कौन-सा रंग देता है?", ["रंगहीन", "गुलाबी", "नीला", "पीला"], "b", "अम्ल में रंगहीन व क्षार में गुलाबी।"],
+      ["मेथिल ऑरेंज अम्लीय विलयन में कौन-सा रंग देता है?", ["पीला", "लाल / गुलाबी", "हरा", "काला"], "b", "अम्लीय माध्यम में लाल-गुलाबी होता है।"],
+      ["अम्ल व धातु की अभिक्रिया से कौन-सी गैस निकलती है?", ["O₂", "CO₂", "H₂", "N₂"], "c", "हाइड्रोजन गैस पॉप ध्वनि के साथ जलती है।"],
+      ["कोई विलयन अंडे के पिसे हुए कवच (CaCO₃) से अभिक्रिया कर एक गैस उत्पन्न करता है जो चूने के पानी को दूधिया कर देती है; विलयन में क्या है?", ["NaCl", "HCl", "LiCl", "KCl"], "b", "अम्ल (HCl) + CaCO₃ → CO₂ गैस।"],
+      ["एक विलयन में H⁺ आयन की सांद्रता 10⁻⁴ M है; विलयन का pH मान होगा —", ["4", "10", "-4", "14"], "a", "pH = -log[H⁺] = 4।"],
+      ["नीला थोथा (कॉपर सल्फेट क्रिस्टल) में क्रिस्टलन के जल के कितने अणु होते हैं?", ["2", "5", "7", "10"], "b", "CuSO₄·5H₂O में 5 जल अणु होते हैं।"],
+      ["धात्विक ऑक्साइड की प्रकृति सामान्यतः कैसी होती है?", ["अम्लीय", "क्षारीय", "उदासीन", "इनमें से कोई नहीं"], "b", "ये अम्ल से क्रिया कर लवण व जल बनाते हैं।"],
+      ["अधात्विक ऑक्साइड (जैसे CO₂, SO₂) की प्रकृति होती है —", ["क्षारीय", "अम्लीय", "लवणीय", "धात्विक"], "b", "ये क्षार से क्रिया कर लवण व जल बनाते हैं।"],
+      ["क्लोर-क्षार प्रक्रिया में कौन-कौन से उत्पाद बनते हैं?", ["NaOH, Cl₂ और H₂", "Na₂CO₃ और CO₂", "CaOCl₂ और H₂O", "NaHCO₃ और NH₄Cl"], "a", "ब्राइन के विद्युत अपघटन से NaOH, Cl₂ व H₂ बनते हैं।"],
+      ["प्रबल अम्ल और दुर्बल क्षारक से बने लवण का pH होगा —", ["7 के बराबर", "7 से अधिक", "7 से कम", "14"], "c", "अम्लीय लवण का pH < 7 होता है।"],
+      ["जल की स्थायी कठोरता दूर करने के लिए किसका उपयोग होता है?", ["बेकिंग सोडा", "धोने का सोडा (Na₂CO₃·10H₂O)", "विरंजक चूर्ण", "प्लास्टर ऑफ पेरिस"], "b", "सोडियम कार्बोनेट उपयोग होता है।"],
+      ["हमारे आमाशय (उदर) में कौन-सा अम्ल उत्पन्न होता है?", ["H₂SO₄", "HCl", "HNO₃", "CH₃COOH"], "b", "हाइड्रोक्लोरिक अम्ल पाचन में सहायक है।"],
+      ["लिटमस विलयन किस पौधे से निकाला जाता है?", ["गुलाब", "लाइकेन (थैलोफाइटा)", "हल्दी", "पिटूनिया"], "b", "लाइकेन से प्राप्त बैंगनी रंजक।"],
+      ["निम्न में कौन प्रबल अम्ल है?", ["CH₃COOH", "H₂CO₃", "HCl", "सिट्रिक अम्ल"], "c", "HCl जलीय विलयन में पूर्णतः आयनित होता है।"],
+      ["निम्न में कौन दुर्बल क्षारक है?", ["NaOH", "KOH", "NH₄OH", "Ca(OH)₂"], "c", "अमोनियम हाइड्रॉक्साइड आंशिक रूप से आयनित होता है।"],
+      ["बेकरी में केक या पाव को मुलायम व स्पंजी बनाने के लिए किसका उपयोग होता है?", ["धोने का सोडा", "बेकिंग पाउडर", "विरंजक चूर्ण", "जिप्सम"], "b", "गरम करने पर CO₂ गैस निकलती है जिससे छिद्र बनते हैं।"]
+    ];
+
+    const shortData = [
+      ["1. पीतल एवं ताँबे के बर्तनों में दही एवं खट्टे पदार्थ क्यों नहीं रखने चाहिए?", "दही व खट्टे पदार्थों में अम्ल होता है जो ताँबे व पीतल (मिश्रधातु) से अभिक्रिया करके विषैले लवण बनाता है, जिससे भोजन विषाक्त हो सकता है।"],
+      ["2. धातु के साथ अम्ल की अभिक्रिया होने पर सामान्यतः कौन-सी गैस निकलती है? इसकी जाँच कैसे करेंगे?", "हाइड्रोजन (H₂) गैस निकलती है (जैसे Zn + H₂SO₄ → ZnSO₄ + H₂↑)। जाँच: गैस के पास जलती हुई मोमबत्ती ले जाने पर यह 'पॉप' (फट-फट) की ध्वनि के साथ जलती है।"],
+      ["3. HCl, HNO₃ आदि जलीय विलयन में अम्लीय अभिलक्षण क्यों प्रदर्शित करते हैं, जबकि ऐल्कोहॉल एवं ग्लूकोज जैसे यौगिकों के विलयनों में अम्लीयता के अभिलक्षण नहीं प्रदर्शित होते?", "HCl व HNO₃ जल में घुलकर H⁺(aq) आयन उत्पन्न करते हैं, जबकि ऐल्कोहॉल व ग्लूकोज में हाइड्रोजन होने पर भी वे आयनित होकर H⁺ आयन मुक्त नहीं करते।"],
+      ["4. अम्ल का जलीय विलयन क्यों विद्युत का चालन करता है?", "जलीय विलयन में अम्ल आयनित होकर मुक्त H⁺ (या H₃O⁺) तथा ऋणायन उत्पन्न करता है, जो विद्युत धारा के प्रवाह में सहायक होते हैं।"],
+      ["5. शुष्क हाइड्रोक्लोरिक गैस शुष्क लिटमस पत्र के रंग को क्यों नहीं बदलती?", "जल की अनुपस्थिति में शुष्क HCl गैस H⁺ आयन उत्पन्न नहीं कर पाती, इसलिए अम्लीय गुण प्रदर्शित नहीं होता।"],
+      ["6. अम्ल को तनुकृत करते समय यह क्यों अनुशंसित करते हैं कि अम्ल को जल में मिलाना चाहिए, न कि जल को अम्ल में?", "अम्ल को जल में घोलना अत्यधिक ऊष्माक्षेपी अभिक्रिया है। सांद्र अम्ल में जल डालने पर उत्पन्न अत्यधिक ऊष्मा से मिश्रण उबलकर बाहर छलक सकता है व त्वचा जल सकती है।"],
+      ["7. आसुत जल विद्युत का चालक क्यों नहीं होता जबकि वर्षा जल होता है?", "आसुत जल शुद्ध होता है और उसमें मुक्त आयन नहीं होते, जबकि वर्षा जल में वायुमंडलीय गैसें (CO₂, SO₂) घुलकर अम्ल बनाती हैं जिससे H⁺ व अन्य आयन उत्पन्न होते हैं।"],
+      ["8. जल की अनुपस्थिति में अम्ल का व्यवहार अम्लीय क्यों नहीं होता?", "क्योंकि अम्ल के अणुओं से H⁺ आयनों का पृथक्करण केवल जल की उपस्थिति में ही संभव होता है।"],
+      ["9. ताज़े दूध के pH का मान 6 होता है। दही बन जाने पर इसके pH के मान में क्या परिवर्तन होगा?", "दही बन जाने पर लैक्टिक अम्ल बनता है जिससे अम्लीयता बढ़ती है और pH का मान 6 से कम हो जाता है।"],
+      ["10. एक ग्वाला ताज़े दूध में थोड़ा बेकिंग सोडा क्यों मिलाता है? इस दूध को दही बनने में अधिक समय क्यों लगता है?", "बेकिंग सोडा (क्षारीय) मिलाने से दूध का pH थोड़ा बढ़ जाता है जिससे लैक्टिक अम्ल बनने पर भी दूध जल्दी खट्टा नहीं होता। दही बनने में अधिक समय लगता है क्योंकि बना हुआ अम्ल पहले क्षारक को उदासीन करता है।"],
+      ["11. प्लास्टर ऑफ पेरिस को आर्द्र-रोधी बर्तन में क्यों रखा जाना चाहिए?", "नमी (जल) के संपर्क में आने पर प्लास्टर ऑफ पेरिस अभिक्रिया करके कठोर ठोस पदार्थ 'जिप्सम' में बदल जाता है और जमने का गुण खो देता है।"],
+      ["12. उदासीनीकरण अभिक्रिया क्या है? दो उदाहरण दीजिए।", "अम्ल व क्षारक की क्रिया से लवण व जल बनने की अभिक्रिया उदासीनीकरण कहलाती है। उदाहरण: (1) NaOH + HCl → NaCl + H₂O, (2) KOH + HNO₃ → KNO₃ + H₂O।"],
+      ["13. क्रिस्टलन का जल किसे कहते हैं? दो उदाहरण लिखिए।", "लवण के एक सूत्र इकाई में निश्चित रूप से जुड़े जल के अणुओं की संख्या को क्रिस्टलन का जल कहते हैं। उदाहरण: CuSO₄·5H₂O (5 अणु), Na₂CO₃·10H₂O (10 अणु)।"],
+      ["14. क्लोर-क्षार प्रक्रिया क्या है? इसका रासायनिक समीकरण लिखिए।", "सोडियम क्लोराइड के जलीय विलयन (ब्राइन) के विद्युत अपघटन से NaOH, Cl₂ तथा H₂ प्राप्त करने की प्रक्रिया क्लोर-क्षार प्रक्रिया कहलाती है: 2NaCl(aq) + 2H₂O(l) → 2NaOH(aq) + Cl₂(g) + H₂(g)।"],
+      ["15. धोने का सोडा एवं बेकिंग सोडा के दो-दो प्रमुख उपयोग लिखिए।", "धोने का सोडा: (1) काँच, साबुन व कागज उद्योग में, (2) जल की स्थायी कठोरता हटाने में। बेकिंग सोडा: (1) बेकिंग पाउडर बनाने में, (2) ऐन्टैसिड व अग्निशामक में।"]
+    ];
+
+    const longData = [
+      ["1. pH स्केल क्या है? दैनिक जीवन में pH के महत्व को पाँच बिंदुओं में विस्तार से समझाइए।", "किसी विलयन में H⁺ आयन की सांद्रता मापने का 0 से 14 तक का स्केल pH स्केल कहलाता है (pH = 7 उदासीन, <7 अम्लीय, >7 क्षारीय)। महत्व: (1) शरीर का कार्य 7.0–7.8 pH पर व अम्लीय वर्षा (pH < 5.6) का प्रभाव; (2) मिट्टी की अम्लीयता सुधारने में चूने का प्रयोग; (3) उदर में HCl व अपच में मिल्क ऑफ मैग्नीशिया (ऐन्टैसिड) का उपयोग; (4) pH < 5.5 पर दंत क्षय व क्षारीय टूथपेस्ट से बचाव; (5) मधुमक्खी/नेटल डंक के मेथैनॉइक अम्ल पर बेकिंग सोडा लगाना।"],
+      ["2. विरंजक चूर्ण (Bleaching Powder) का रासायनिक नाम, सूत्र, निर्माण विधि, समीकरण एवं चार उपयोग लिखिए।", "रासायनिक नाम: कैल्शियम ऑक्सीक्लोराइड; सूत्र: CaOCl₂। निर्माण: शुष्क बुझे हुए चूने Ca(OH)₂ पर क्लोरीन गैस प्रवाहित करने से बनता है: Ca(OH)₂ + Cl₂ → CaOCl₂ + H₂O। उपयोग: (1) सूती व लिनेन वस्त्रों के विरंजन में; (2) कागज फैक्ट्री में लकड़ी की लुगदी के विरंजन में; (3) पीने के पानी को रोगाणुमुक्त करने में; (4) रासायनिक उद्योगों में उपचायक (ऑक्सीकारक) के रूप में।"],
+      ["3. बेकिंग सोडा तथा धोने के सोडे के निर्माण की विधि, रासायनिक समीकरण एवं उपयोगों का वर्णन कीजिए।", "बेकिंग सोडा (NaHCO₃): NaCl, H₂O, CO₂ व NH₃ की क्रिया से बनता है (NaCl + H₂O + CO₂ + NH₃ → NH₄Cl + NaHCO₃)। उपयोग: बेकिंग पाउडर व ऐन्टैसिड में। धोने का सोडा (Na₂CO₃·10H₂O): बेकिंग सोडा को गर्म करके प्राप्त Na₂CO₃ के पुनः क्रिस्टलीकरण से बनता है (Na₂CO₃ + 10H₂O → Na₂CO₃·10H₂O)। उपयोग: काँच/साबुन उद्योग व जल की स्थायी कठोरता हटाने में।"],
+      ["4. प्लास्टर ऑफ पेरिस (POP) कैसे बनाया जाता है? इसकी जल के साथ अभिक्रिया का समीकरण तथा चार उपयोग लिखिए।", "जिप्सम (CaSO₄·2H₂O) को 373 K ताप पर गर्म करने पर यह जल के 1½ अणु त्यागकर कैल्शियम सल्फेट अर्धहाइड्रेट (CaSO₄·½H₂O) अर्थात् POP बनाता है। जल मिलाने पर यह पुनः कठोर जिप्सम बन जाता है: CaSO₄·½H₂O + 1½H₂O → CaSO₄·2H₂O। उपयोग: (1) टूटी हड्डियों पर प्लास्टर चढ़ाने में; (2) मूर्तियाँ व खिलौने बनाने में; (3) साँचे व मॉडल बनाने में; (4) दीवारों व छत को चिकना करने में।"],
+      ["5. अम्ल एवं क्षारक के रासायनिक गुणधर्मों की तुलना चार प्रमुख अभिक्रियाओं एवं समीकरणों के साथ कीजिए।", "(1) लिटमस परीक्षण: अम्ल नीले को लाल, क्षारक लाल को नीला करता है। (2) धातु से क्रिया: दोनों सक्रिय धातु से H₂ गैस देते हैं (Zn + H₂SO₄ → ZnSO₄ + H₂; 2NaOH + Zn → Na₂ZnO₂ + H₂)। (3) कार्बोनेट से क्रिया: अम्ल CO₂ गैस देते हैं (Na₂CO₃ + 2HCl → 2NaCl + H₂O + CO₂), जबकि क्षारक कार्बोनेट से क्रिया नहीं करते। (4) उदासीनीकरण: अम्ल + क्षारक → लवण + जल (HCl + NaOH → NaCl + H₂O)।"]
+    ];
+
+    const mcqList = document.getElementById("mcq-list");
+    mcqData.forEach((item, idx) => {
+      const qNum = idx + 1;
+      const opts = ["a", "b", "c", "d"].map((key, i) =>
+        `<label><input type="radio" name="mcq${idx}" value="${key}"> (${key.toUpperCase()}) ${item[1][i]}</label>`
+      ).join("");
+      mcqList.innerHTML += `
+        <div class="mcq-item">
+          <p><strong>प्र.${qNum}. ${item[0]}</strong></p>
+          ${opts}
+          <div id="fb${idx}" class="mcq-feedback"></div>
+        </div>`;
+    });
+
+    function evaluateMCQs() {
+      let score = 0;
+      mcqData.forEach((item, idx) => {
+        const chosen = document.querySelector(`input[name="mcq${idx}"]:checked`);
+        const fb = document.getElementById(`fb${idx}`);
+        if (chosen && chosen.value === item[2]) {
+          score++;
+          fb.style.color = "#15803d";
+          fb.textContent = `सही! (${item[2].toUpperCase()}) — ${item[3]}`;
+        } else {
+          fb.style.color = "#b91c1c";
+          fb.textContent = `गलत/अनुत्तरित। सही उत्तर: (${item[2].toUpperCase()}) — ${item[3]}`;
+        }
+      });
+      document.getElementById("mcq-summary").textContent = `आपका स्कोर: ${score} / 30`;
+    }
+
+    function resetMCQs() {
+      mcqData.forEach((_, idx) => {
+        document.querySelectorAll(`input[name="mcq${idx}"]`).forEach(el => {
+          el.checked = false;
+        });
+        document.getElementById(`fb${idx}`).textContent = "";
+      });
+      document.getElementById("mcq-summary").textContent = "स्कोर: अभी जाँचा नहीं गया (0 / 30)";
+    }
+
+    const shortList = document.getElementById("short-list");
+    shortData.forEach(([q, a]) => {
+      shortList.innerHTML += `
+        <div class="qa-box">
+          <p><strong>${q}</strong></p>
+          <details><summary>उत्तर देखें</summary><p>${a}</p></details>
+        </div>`;
+    });
+
+    const longList = document.getElementById("long-list");
+    longData.forEach(([q, a]) => {
+      longList.innerHTML += `
+        <div class="long-box">
+          <p><strong>${q}</strong></p>
+          <details><summary>विस्तृत उत्तर देखें</summary><p>${a}</p></details>
+        </div>`;
+    });
+  </script>
+</body>
+</html>
